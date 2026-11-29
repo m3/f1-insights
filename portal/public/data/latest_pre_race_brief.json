@@ -4,13 +4,13 @@
   "raceName": "Qatar Grand Prix",
   "circuitName": "Lusail International Circuit",
   "date": "2026-11-29",
-  "generatedAt": "2026-11-29T09:53:53.615073",
+  "generatedAt": "2026-11-29T18:32:16.678555",
   "facts": [
     {
       "topic": "Championship Stakes",
       "badge": "Title Race",
-      "detail": "Antonelli leads Verstappen by 98 points in the World Drivers' Championship heading into Qatar Grand Prix.",
-      "stat": "98 Pts Gap",
+      "detail": "Antonelli leads Verstappen by 111 points in the World Drivers' Championship heading into Qatar Grand Prix.",
+      "stat": "111 Pts Gap",
       "source": "JolpicaErgast"
     }
   ],
@@ -23,8 +23,8 @@
     {
       "position": "1",
       "positionText": "1",
-      "points": "402",
-      "wins": "9",
+      "points": "427",
+      "wins": "10",
       "Driver": {
         "driverId": "antonelli",
         "permanentNumber": "12",
@@ -47,7 +47,7 @@
     {
       "position": "2",
       "positionText": "2",
-      "points": "304",
+      "points": "316",
       "wins": "4",
       "Driver": {
         "driverId": "max_verstappen",
@@ -71,31 +71,7 @@
     {
       "position": "3",
       "positionText": "3",
-      "points": "267",
-      "wins": "1",
-      "Driver": {
-        "driverId": "hamilton",
-        "permanentNumber": "44",
-        "code": "HAM",
-        "url": "http://en.wikipedia.org/wiki/Lewis_Hamilton",
-        "givenName": "Lewis",
-        "familyName": "Hamilton",
-        "dateOfBirth": "1985-01-07",
-        "nationality": "British"
-      },
-      "Constructors": [
-        {
-          "constructorId": "ferrari",
-          "url": "https://en.wikipedia.org/wiki/Scuderia_Ferrari",
-          "name": "Ferrari",
-          "nationality": "Italian"
-        }
-      ]
-    },
-    {
-      "position": "4",
-      "positionText": "4",
-      "points": "264",
+      "points": "282",
       "wins": "3",
       "Driver": {
         "driverId": "russell",
@@ -117,9 +93,33 @@
       ]
     },
     {
+      "position": "4",
+      "positionText": "4",
+      "points": "275",
+      "wins": "1",
+      "Driver": {
+        "driverId": "hamilton",
+        "permanentNumber": "44",
+        "code": "HAM",
+        "url": "http://en.wikipedia.org/wiki/Lewis_Hamilton",
+        "givenName": "Lewis",
+        "familyName": "Hamilton",
+        "dateOfBirth": "1985-01-07",
+        "nationality": "British"
+      },
+      "Constructors": [
+        {
+          "constructorId": "ferrari",
+          "url": "https://en.wikipedia.org/wiki/Scuderia_Ferrari",
+          "name": "Ferrari",
+          "nationality": "Italian"
+        }
+      ]
+    },
+    {
       "position": "5",
       "positionText": "5",
-      "points": "264",
+      "points": "274",
       "wins": "3",
       "Driver": {
         "driverId": "norris",
@@ -141,5 +141,5 @@
       ]
     }
   ],
-  "markdown": "# \ud83c\udfce\ufe0f F1 PRE-RACE BRIEFING: QATAR GRAND PRIX\n**Location**: Lusail International Circuit | **Date**: 2026-11-29\n\n> *Deterministic Data Brief for the Qatar Grand Prix*\n\n---\n\n### \ud83d\udccc KEY WEEKEND HIGHLIGHTS & STRATEGY FORECAST\n- **[Title Race] Championship Stakes** (*98 Pts Gap*)\n  Antonelli leads Verstappen by 98 points in the World Drivers' Championship heading into Qatar Grand Prix.\n\n### \u26a0\ufe0f DRIVER PENALTY & LICENSE WATCH\nPenalty points data unavailable.\n\n### \ud83c\udfc6 CURRENT CHAMPIONSHIP TOP 5\n1. **Andrea Kimi Antonelli** (Mercedes) - 402 Pts (9 Wins)\n2. **Max Verstappen** (Red Bull) - 304 Pts (4 Wins)\n3. **Lewis Hamilton** (Ferrari) - 267 Pts (1 Wins)\n4. **George Russell** (Mercedes) - 264 Pts (3 Wins)\n5. **Lando Norris** (McLaren) - 264 Pts (3 Wins)\n"
+  "markdown": "# \ud83c\udfce\ufe0f F1 PRE-RACE BRIEFING: QATAR GRAND PRIX\n**Location**: Lusail International Circuit | **Date**: 2026-11-29\n\n> *Deterministic Data Brief for the Qatar Grand Prix*\n\n---\n\n### \ud83d\udccc KEY WEEKEND HIGHLIGHTS & STRATEGY FORECAST\n- **[Title Race] Championship Stakes** (*111 Pts Gap*)\n  Antonelli leads Verstappen by 111 points in the World Drivers' Championship heading into Qatar Grand Prix.\n\n### \u26a0\ufe0f DRIVER PENALTY & LICENSE WATCH\nPenalty points data unavailable.\n\n### \ud83c\udfc6 CURRENT CHAMPIONSHIP TOP 5\n1. **Andrea Kimi Antonelli** (Mercedes) - 427 Pts (10 Wins)\n2. **Max Verstappen** (Red Bull) - 316 Pts (4 Wins)\n3. **George Russell** (Mercedes) - 282 Pts (3 Wins)\n4. **Lewis Hamilton** (Ferrari) - 275 Pts (1 Wins)\n5. **Lando Norris** (McLaren) - 274 Pts (3 Wins)\n"
 }

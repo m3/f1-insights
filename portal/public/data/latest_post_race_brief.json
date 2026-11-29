@@ -4,7 +4,7 @@
   "raceName": "Qatar Grand Prix",
   "circuitName": "Lusail International Circuit",
   "date": "2026-11-29",
-  "generatedAt": "2026-11-29T09:53:53.615509",
+  "generatedAt": "2026-11-29T18:32:16.679130",
   "facts": [],
   "teammateBattles": [
     {
@@ -33,8 +33,8 @@
     {
       "position": "1",
       "positionText": "1",
-      "points": "402",
-      "wins": "9",
+      "points": "427",
+      "wins": "10",
       "Driver": {
         "driverId": "antonelli",
         "permanentNumber": "12",
@@ -57,7 +57,7 @@
     {
       "position": "2",
       "positionText": "2",
-      "points": "304",
+      "points": "316",
       "wins": "4",
       "Driver": {
         "driverId": "max_verstappen",
@@ -81,31 +81,7 @@
     {
       "position": "3",
       "positionText": "3",
-      "points": "267",
-      "wins": "1",
-      "Driver": {
-        "driverId": "hamilton",
-        "permanentNumber": "44",
-        "code": "HAM",
-        "url": "http://en.wikipedia.org/wiki/Lewis_Hamilton",
-        "givenName": "Lewis",
-        "familyName": "Hamilton",
-        "dateOfBirth": "1985-01-07",
-        "nationality": "British"
-      },
-      "Constructors": [
-        {
-          "constructorId": "ferrari",
-          "url": "https://en.wikipedia.org/wiki/Scuderia_Ferrari",
-          "name": "Ferrari",
-          "nationality": "Italian"
-        }
-      ]
-    },
-    {
-      "position": "4",
-      "positionText": "4",
-      "points": "264",
+      "points": "282",
       "wins": "3",
       "Driver": {
         "driverId": "russell",
@@ -127,9 +103,33 @@
       ]
     },
     {
+      "position": "4",
+      "positionText": "4",
+      "points": "275",
+      "wins": "1",
+      "Driver": {
+        "driverId": "hamilton",
+        "permanentNumber": "44",
+        "code": "HAM",
+        "url": "http://en.wikipedia.org/wiki/Lewis_Hamilton",
+        "givenName": "Lewis",
+        "familyName": "Hamilton",
+        "dateOfBirth": "1985-01-07",
+        "nationality": "British"
+      },
+      "Constructors": [
+        {
+          "constructorId": "ferrari",
+          "url": "https://en.wikipedia.org/wiki/Scuderia_Ferrari",
+          "name": "Ferrari",
+          "nationality": "Italian"
+        }
+      ]
+    },
+    {
       "position": "5",
       "positionText": "5",
-      "points": "264",
+      "points": "274",
       "wins": "3",
       "Driver": {
         "driverId": "norris",
