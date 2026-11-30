@@ -1,15 +1,15 @@
 {
   "type": "PRE_RACE",
-  "title": "Pre-Race Preview: Qatar Grand Prix",
-  "raceName": "Qatar Grand Prix",
-  "circuitName": "Lusail International Circuit",
-  "date": "2026-11-29",
-  "generatedAt": "2026-11-29T18:32:16.678555",
+  "title": "Pre-Race Preview: Abu Dhabi Grand Prix",
+  "raceName": "Abu Dhabi Grand Prix",
+  "circuitName": "Yas Marina Circuit",
+  "date": "2026-12-06",
+  "generatedAt": "2026-11-30T01:07:58.989886",
   "facts": [
     {
       "topic": "Championship Stakes",
       "badge": "Title Race",
-      "detail": "Antonelli leads Verstappen by 111 points in the World Drivers' Championship heading into Qatar Grand Prix.",
+      "detail": "Antonelli leads Verstappen by 111 points in the World Drivers' Championship heading into Abu Dhabi Grand Prix.",
       "stat": "111 Pts Gap",
       "source": "JolpicaErgast"
     }
@@ -141,5 +141,5 @@
       ]
     }
   ],
-  "markdown": "# \ud83c\udfce\ufe0f F1 PRE-RACE BRIEFING: QATAR GRAND PRIX\n**Location**: Lusail International Circuit | **Date**: 2026-11-29\n\n> *Deterministic Data Brief for the Qatar Grand Prix*\n\n---\n\n### \ud83d\udccc KEY WEEKEND HIGHLIGHTS & STRATEGY FORECAST\n- **[Title Race] Championship Stakes** (*111 Pts Gap*)\n  Antonelli leads Verstappen by 111 points in the World Drivers' Championship heading into Qatar Grand Prix.\n\n### \u26a0\ufe0f DRIVER PENALTY & LICENSE WATCH\nPenalty points data unavailable.\n\n### \ud83c\udfc6 CURRENT CHAMPIONSHIP TOP 5\n1. **Andrea Kimi Antonelli** (Mercedes) - 427 Pts (10 Wins)\n2. **Max Verstappen** (Red Bull) - 316 Pts (4 Wins)\n3. **George Russell** (Mercedes) - 282 Pts (3 Wins)\n4. **Lewis Hamilton** (Ferrari) - 275 Pts (1 Wins)\n5. **Lando Norris** (McLaren) - 274 Pts (3 Wins)\n"
+  "markdown": "# \ud83c\udfce\ufe0f F1 PRE-RACE BRIEFING: ABU DHABI GRAND PRIX\n**Location**: Yas Marina Circuit | **Date**: 2026-12-06\n\n> *Deterministic Data Brief for the Abu Dhabi Grand Prix*\n\n---\n\n### \ud83d\udccc KEY WEEKEND HIGHLIGHTS & STRATEGY FORECAST\n- **[Title Race] Championship Stakes** (*111 Pts Gap*)\n  Antonelli leads Verstappen by 111 points in the World Drivers' Championship heading into Abu Dhabi Grand Prix.\n\n### \u26a0\ufe0f DRIVER PENALTY & LICENSE WATCH\nPenalty points data unavailable.\n\n### \ud83c\udfc6 CURRENT CHAMPIONSHIP TOP 5\n1. **Andrea Kimi Antonelli** (Mercedes) - 427 Pts (10 Wins)\n2. **Max Verstappen** (Red Bull) - 316 Pts (4 Wins)\n3. **George Russell** (Mercedes) - 282 Pts (3 Wins)\n4. **Lewis Hamilton** (Ferrari) - 275 Pts (1 Wins)\n5. **Lando Norris** (McLaren) - 274 Pts (3 Wins)\n"
 }

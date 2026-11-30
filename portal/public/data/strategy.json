@@ -1,33 +1,7 @@
 {
   "gridPenalties": {
     "startingGridImpacts": [],
-    "inRaceTimePenalties": [
-      {
-        "message": "FIA STEWARDS: TURN 2 INCIDENT INVOLVING CARS 41 (LIN) AND 30 (LAW) REVIEWED NO FURTHER INVESTIGATION - CAUSING A COLLISION (19:03:53)",
-        "lap": 4,
-        "category": "Steward Decision"
-      },
-      {
-        "message": "FIA STEWARDS: INCIDENT INVOLVING CAR 55 (SAI) REVIEWED NO FURTHER INVESTIGATION - FALSE START - MOVING BEFORE SIGNAL (19:03:29)",
-        "lap": 12,
-        "category": "Steward Decision"
-      },
-      {
-        "message": "FIA STEWARDS: INCIDENT INVOLVING CAR 18 (STR) UNDER INVESTIGATION - UNSAFE RELEASE (19:16:24)",
-        "lap": 13,
-        "category": "Steward Decision"
-      },
-      {
-        "message": "FIA STEWARDS: INCIDENT INVOLVING CAR 18 (STR) WILL BE INVESTIGATED AFTER THE RACE - UNSAFE RELEASE (19:16:24)",
-        "lap": 15,
-        "category": "Steward Decision"
-      },
-      {
-        "message": "CAR 18 (STR) LAP DELETED - TRACK LIMITS AT TURN 4 LAP 24 19:40:12 (PIT)",
-        "lap": 27,
-        "category": "Track Limits"
-      }
-    ]
+    "inRaceTimePenalties": []
   },
   "penaltyWatch": {
     "high_risk_drivers": [],
