@@ -1,6 +1,6 @@
 {
   "schema_version": "5.0",
-  "updatedAt": "2026-12-04T17:55:18.013018Z",
+  "updatedAt": "2026-12-05T00:23:58.377655Z",
   "timeline": {
     "format": "standard",
     "macroState": "POST_SESSION",
@@ -1943,7 +1943,7 @@
   "socialSentiment": {
     "version": "2026.3",
     "overallSentiment": "NEUTRAL",
-    "sentimentScore": 59,
+    "sentimentScore": 60,
     "monitoredAccountsCount": 11,
     "youtubeSourcesCount": 5,
     "trendingHashtags": [
@@ -2012,7 +2012,7 @@
         "code": "NOR",
         "handle": "LandoNorris",
         "team": "McLaren",
-        "score": 69,
+        "score": 70,
         "sentiment": "Mixed",
         "buzz": "Monitored engagement around @LandoNorris"
       },
@@ -2021,7 +2021,7 @@
         "code": "PIA",
         "handle": "OscarPiastri",
         "team": "McLaren",
-        "score": 65,
+        "score": 66,
         "sentiment": "Mixed",
         "buzz": "Monitored engagement around @OscarPiastri"
       },
@@ -2030,7 +2030,7 @@
         "code": "LEC",
         "handle": "Charles_Leclerc",
         "team": "Ferrari",
-        "score": 61,
+        "score": 62,
         "sentiment": "Mixed",
         "buzz": "Monitored engagement around @Charles_Leclerc"
       },
@@ -2039,7 +2039,7 @@
         "code": "HAM",
         "handle": "LewisHamilton",
         "team": "Ferrari",
-        "score": 57,
+        "score": 58,
         "sentiment": "Mixed",
         "buzz": "Monitored engagement around @LewisHamilton"
       },
@@ -2048,7 +2048,7 @@
         "code": "VER",
         "handle": "Max33Verstappen",
         "team": "Red Bull",
-        "score": 53,
+        "score": 54,
         "sentiment": "Mixed",
         "buzz": "Monitored engagement around @Max33Verstappen"
       },
@@ -2057,22 +2057,12 @@
         "code": "LAW",
         "handle": "LiamLawson30",
         "team": "Red Bull",
-        "score": 49,
+        "score": 50,
         "sentiment": "Mixed",
         "buzz": "Monitored engagement around @LiamLawson30"
       }
     ],
     "breakingNewsTweets": [
-      {
-        "author": "Formula 1",
-        "handle": "NewsRadar",
-        "type": "Media Outlet",
-        "weight": 0.8,
-        "text": "Why the Hungarian Grand Prix is special - Formula 1",
-        "likes": "N/A",
-        "retweets": "N/A",
-        "time": "Thu, 03 Dec 2026 10:43:56 GMT"
-      },
       {
         "author": "Formula 1",
         "handle": "NewsRadar",
@@ -2084,31 +2074,41 @@
         "time": "Sun, 26 Jul 2026 07:00:00 GMT"
       },
       {
+        "author": "Oracle Red Bull Racing",
+        "handle": "NewsRadar",
+        "type": "Media Outlet",
+        "weight": 0.8,
+        "text": "Hungarian Grand Prix 2026: Race Report - Oracle Red Bull Racing",
+        "likes": "N/A",
+        "retweets": "N/A",
+        "time": "Sun, 29 Nov 2026 08:00:00 GMT"
+      },
+      {
+        "author": "McLaren.com",
+        "handle": "NewsRadar",
+        "type": "Media Outlet",
+        "weight": 0.8,
+        "text": "2026 HUNGARIAN GRAND PRIX \u2013 RACE REPORT - McLaren.com",
+        "likes": "N/A",
+        "retweets": "N/A",
+        "time": "Sun, 26 Jul 2026 07:00:00 GMT"
+      },
+      {
+        "author": "Forbes",
+        "handle": "NewsRadar",
+        "type": "Media Outlet",
+        "weight": 0.8,
+        "text": "Starting Grid For The 2026 F1 Hungarian Grand Prix After Penalties - Forbes",
+        "likes": "N/A",
+        "retweets": "N/A",
+        "time": "Sat, 25 Jul 2026 07:00:00 GMT"
+      },
+      {
         "author": "Formula 1",
         "handle": "NewsRadar",
         "type": "Media Outlet",
         "weight": 0.8,
         "text": "Facts, stats and trivia ahead of the 2026 Hungarian GP - Formula 1",
-        "likes": "N/A",
-        "retweets": "N/A",
-        "time": "Thu, 23 Jul 2026 07:00:00 GMT"
-      },
-      {
-        "author": "Formula 1",
-        "handle": "NewsRadar",
-        "type": "Media Outlet",
-        "weight": 0.8,
-        "text": "What is the weather forecast for the 2026 Hungarian Grand Prix? - Formula 1",
-        "likes": "N/A",
-        "retweets": "N/A",
-        "time": "Wed, 22 Jul 2026 07:00:00 GMT"
-      },
-      {
-        "author": "Formula 1",
-        "handle": "NewsRadar",
-        "type": "Media Outlet",
-        "weight": 0.8,
-        "text": "CIRCUIT GUIDE: Everything you need to know about the Hungaroring - Formula 1",
         "likes": "N/A",
         "retweets": "N/A",
         "time": "Thu, 23 Jul 2026 07:00:00 GMT"
@@ -2120,20 +2120,40 @@
         "handle": "NewsRadar",
         "type": "Media Outlet",
         "weight": 0.8,
-        "text": "Why the Hungarian Grand Prix is special - Formula 1",
-        "likes": "N/A",
-        "retweets": "N/A",
-        "time": "Thu, 03 Dec 2026 10:43:56 GMT"
-      },
-      {
-        "author": "Formula 1",
-        "handle": "NewsRadar",
-        "type": "Media Outlet",
-        "weight": 0.8,
         "text": "Norris beats Verstappen and Antonelli to victory in Hungary - Formula 1",
         "likes": "N/A",
         "retweets": "N/A",
         "time": "Sun, 26 Jul 2026 07:00:00 GMT"
+      },
+      {
+        "author": "Oracle Red Bull Racing",
+        "handle": "NewsRadar",
+        "type": "Media Outlet",
+        "weight": 0.8,
+        "text": "Hungarian Grand Prix 2026: Race Report - Oracle Red Bull Racing",
+        "likes": "N/A",
+        "retweets": "N/A",
+        "time": "Sun, 29 Nov 2026 08:00:00 GMT"
+      },
+      {
+        "author": "McLaren.com",
+        "handle": "NewsRadar",
+        "type": "Media Outlet",
+        "weight": 0.8,
+        "text": "2026 HUNGARIAN GRAND PRIX \u2013 RACE REPORT - McLaren.com",
+        "likes": "N/A",
+        "retweets": "N/A",
+        "time": "Sun, 26 Jul 2026 07:00:00 GMT"
+      },
+      {
+        "author": "Forbes",
+        "handle": "NewsRadar",
+        "type": "Media Outlet",
+        "weight": 0.8,
+        "text": "Starting Grid For The 2026 F1 Hungarian Grand Prix After Penalties - Forbes",
+        "likes": "N/A",
+        "retweets": "N/A",
+        "time": "Sat, 25 Jul 2026 07:00:00 GMT"
       },
       {
         "author": "Formula 1",
@@ -2141,26 +2161,6 @@
         "type": "Media Outlet",
         "weight": 0.8,
         "text": "Facts, stats and trivia ahead of the 2026 Hungarian GP - Formula 1",
-        "likes": "N/A",
-        "retweets": "N/A",
-        "time": "Thu, 23 Jul 2026 07:00:00 GMT"
-      },
-      {
-        "author": "Formula 1",
-        "handle": "NewsRadar",
-        "type": "Media Outlet",
-        "weight": 0.8,
-        "text": "What is the weather forecast for the 2026 Hungarian Grand Prix? - Formula 1",
-        "likes": "N/A",
-        "retweets": "N/A",
-        "time": "Wed, 22 Jul 2026 07:00:00 GMT"
-      },
-      {
-        "author": "Formula 1",
-        "handle": "NewsRadar",
-        "type": "Media Outlet",
-        "weight": 0.8,
-        "text": "CIRCUIT GUIDE: Everything you need to know about the Hungaroring - Formula 1",
         "likes": "N/A",
         "retweets": "N/A",
         "time": "Thu, 23 Jul 2026 07:00:00 GMT"
