@@ -4,13 +4,13 @@
   "raceName": "Abu Dhabi Grand Prix",
   "circuitName": "Yas Marina Circuit",
   "date": "2026-12-06",
-  "generatedAt": "2026-12-06T15:32:20.313155",
+  "generatedAt": "2026-12-06T22:39:12.628557",
   "facts": [
     {
       "topic": "Championship Stakes",
       "badge": "Title Race",
-      "detail": "Antonelli leads Verstappen by 111 points in the World Drivers' Championship heading into Abu Dhabi Grand Prix.",
-      "stat": "111 Pts Gap",
+      "detail": "Antonelli leads Verstappen by 101 points in the World Drivers' Championship heading into Abu Dhabi Grand Prix.",
+      "stat": "101 Pts Gap",
       "source": "JolpicaErgast"
     }
   ],
@@ -23,7 +23,7 @@
     {
       "position": "1",
       "positionText": "1",
-      "points": "427",
+      "points": "442",
       "wins": "10",
       "Driver": {
         "driverId": "antonelli",
@@ -47,8 +47,8 @@
     {
       "position": "2",
       "positionText": "2",
-      "points": "316",
-      "wins": "4",
+      "points": "341",
+      "wins": "5",
       "Driver": {
         "driverId": "max_verstappen",
         "permanentNumber": "3",
@@ -71,7 +71,7 @@
     {
       "position": "3",
       "positionText": "3",
-      "points": "282",
+      "points": "292",
       "wins": "3",
       "Driver": {
         "driverId": "russell",
@@ -95,31 +95,7 @@
     {
       "position": "4",
       "positionText": "4",
-      "points": "275",
-      "wins": "1",
-      "Driver": {
-        "driverId": "hamilton",
-        "permanentNumber": "44",
-        "code": "HAM",
-        "url": "http://en.wikipedia.org/wiki/Lewis_Hamilton",
-        "givenName": "Lewis",
-        "familyName": "Hamilton",
-        "dateOfBirth": "1985-01-07",
-        "nationality": "British"
-      },
-      "Constructors": [
-        {
-          "constructorId": "ferrari",
-          "url": "https://en.wikipedia.org/wiki/Scuderia_Ferrari",
-          "name": "Ferrari",
-          "nationality": "Italian"
-        }
-      ]
-    },
-    {
-      "position": "5",
-      "positionText": "5",
-      "points": "274",
+      "points": "286",
       "wins": "3",
       "Driver": {
         "driverId": "norris",
@@ -139,7 +115,31 @@
           "nationality": "British"
         }
       ]
+    },
+    {
+      "position": "5",
+      "positionText": "5",
+      "points": "283",
+      "wins": "1",
+      "Driver": {
+        "driverId": "hamilton",
+        "permanentNumber": "44",
+        "code": "HAM",
+        "url": "http://en.wikipedia.org/wiki/Lewis_Hamilton",
+        "givenName": "Lewis",
+        "familyName": "Hamilton",
+        "dateOfBirth": "1985-01-07",
+        "nationality": "British"
+      },
+      "Constructors": [
+        {
+          "constructorId": "ferrari",
+          "url": "https://en.wikipedia.org/wiki/Scuderia_Ferrari",
+          "name": "Ferrari",
+          "nationality": "Italian"
+        }
+      ]
     }
   ],
-  "markdown": "# \ud83c\udfce\ufe0f F1 PRE-RACE BRIEFING: ABU DHABI GRAND PRIX\n**Location**: Yas Marina Circuit | **Date**: 2026-12-06\n\n> *Deterministic Data Brief for the Abu Dhabi Grand Prix*\n\n---\n\n### \ud83d\udccc KEY WEEKEND HIGHLIGHTS & STRATEGY FORECAST\n- **[Title Race] Championship Stakes** (*111 Pts Gap*)\n  Antonelli leads Verstappen by 111 points in the World Drivers' Championship heading into Abu Dhabi Grand Prix.\n\n### \u26a0\ufe0f DRIVER PENALTY & LICENSE WATCH\nPenalty points data unavailable.\n\n### \ud83c\udfc6 CURRENT CHAMPIONSHIP TOP 5\n1. **Andrea Kimi Antonelli** (Mercedes) - 427 Pts (10 Wins)\n2. **Max Verstappen** (Red Bull) - 316 Pts (4 Wins)\n3. **George Russell** (Mercedes) - 282 Pts (3 Wins)\n4. **Lewis Hamilton** (Ferrari) - 275 Pts (1 Wins)\n5. **Lando Norris** (McLaren) - 274 Pts (3 Wins)\n"
+  "markdown": "# \ud83c\udfce\ufe0f F1 PRE-RACE BRIEFING: ABU DHABI GRAND PRIX\n**Location**: Yas Marina Circuit | **Date**: 2026-12-06\n\n> *Deterministic Data Brief for the Abu Dhabi Grand Prix*\n\n---\n\n### \ud83d\udccc KEY WEEKEND HIGHLIGHTS & STRATEGY FORECAST\n- **[Title Race] Championship Stakes** (*101 Pts Gap*)\n  Antonelli leads Verstappen by 101 points in the World Drivers' Championship heading into Abu Dhabi Grand Prix.\n\n### \u26a0\ufe0f DRIVER PENALTY & LICENSE WATCH\nPenalty points data unavailable.\n\n### \ud83c\udfc6 CURRENT CHAMPIONSHIP TOP 5\n1. **Andrea Kimi Antonelli** (Mercedes) - 442 Pts (10 Wins)\n2. **Max Verstappen** (Red Bull) - 341 Pts (5 Wins)\n3. **George Russell** (Mercedes) - 292 Pts (3 Wins)\n4. **Lando Norris** (McLaren) - 286 Pts (3 Wins)\n5. **Lewis Hamilton** (Ferrari) - 283 Pts (1 Wins)\n"
 }
