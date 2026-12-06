@@ -1,7 +1,133 @@
 {
   "gridPenalties": {
     "startingGridImpacts": [],
-    "inRaceTimePenalties": []
+    "inRaceTimePenalties": [
+      {
+        "message": "FIA STEWARDS: INCIDENT INVOLVING CAR 51 (CAM) WILL BE INVESTIGATED AFTER THE RACE - FAILING TO FOLLOW RACE DIRECTORS INSTRUCTIONS \u2013 PRACTICE START INFRINGEMENT (16:24:15)",
+        "lap": 1,
+        "category": "Steward Decision"
+      },
+      {
+        "message": "FIA STEWARDS: TURN 6 INCIDENT INVOLVING CARS 41 (LIN) AND 10 (GAS) - CAUSING A COLLISION - UNDER INVESTIGATION (17:04:14)",
+        "lap": 6,
+        "category": "Steward Decision"
+      },
+      {
+        "message": "FIA STEWARDS: 5 SECOND TIME PENALTY FOR CAR 10 (GAS) - CAUSING A COLLISION (17:04:14)",
+        "lap": 7,
+        "category": "Other"
+      },
+      {
+        "message": "FIA STEWARDS: 5 SECOND TIME PENALTY FOR CAR 10 (GAS) - CAUSING A COLLISION (17:04:14)",
+        "lap": 7,
+        "category": "Steward Decision"
+      },
+      {
+        "message": "FIA STEWARDS: TURN 7 INCIDENT INVOLVING CARS 81 (PIA) AND 44 (HAM) REVIEWED NO FURTHER INVESTIGATION (17:04:19)",
+        "lap": 7,
+        "category": "Steward Decision"
+      },
+      {
+        "message": "FIA STEWARDS: INCIDENT INVOLVING CAR 18 (STR) UNDER INVESTIGATION - TRACK LIMITS",
+        "lap": 19,
+        "category": "Steward Decision"
+      },
+      {
+        "message": "FIA STEWARDS: 5 SECOND TIME PENALTY FOR CAR 18 (STR) - TRACK LIMITS",
+        "lap": 19,
+        "category": "Other"
+      },
+      {
+        "message": "FIA STEWARDS: 5 SECOND TIME PENALTY FOR CAR 18 (STR) - TRACK LIMITS",
+        "lap": 19,
+        "category": "Steward Decision"
+      },
+      {
+        "message": "FIA STEWARDS: PENALTY SERVED - 5 SECOND TIME PENALTY FOR CAR 10 (GAS) (17:04:14)",
+        "lap": 21,
+        "category": "Other"
+      },
+      {
+        "message": "FIA STEWARDS: PENALTY SERVED - 5 SECOND TIME PENALTY FOR CAR 10 (GAS) (17:04:14)",
+        "lap": 21,
+        "category": "Steward Decision"
+      },
+      {
+        "message": "FIA STEWARDS: TURN 7 INCIDENT INVOLVING CAR 6 (HAD) UNDER INVESTIGATION - LEAVING THE TRACK AND GAINING AN ADVANTAGE (17:39:21)",
+        "lap": 25,
+        "category": "Steward Decision"
+      },
+      {
+        "message": "FIA STEWARDS: TURN 7 INCIDENT INVOLVING CAR 6 (HAD) NO FURTHER ACTION - LEAVING THE TRACK AND GAINING AN ADVANTAGE (17:39:21)",
+        "lap": 26,
+        "category": "Steward Decision"
+      },
+      {
+        "message": "FIA STEWARDS: PENALTY SERVED - 5 SECOND TIME PENALTY FOR CAR 18 (STR) - TRACK LIMITS",
+        "lap": 29,
+        "category": "Other"
+      },
+      {
+        "message": "FIA STEWARDS: PENALTY SERVED - 5 SECOND TIME PENALTY FOR CAR 18 (STR) - TRACK LIMITS",
+        "lap": 29,
+        "category": "Steward Decision"
+      },
+      {
+        "message": "CAR 1 (NOR) LAP DELETED - TRACK LIMITS AT TURN 7 LAP 31 17:49:40 (PIT)",
+        "lap": 32,
+        "category": "Track Limits"
+      },
+      {
+        "message": "FIA STEWARDS: INCIDENT INVOLVING CAR 30 (LAW) UNDER INVESTIGATION - TRACK LIMITS",
+        "lap": 40,
+        "category": "Steward Decision"
+      },
+      {
+        "message": "FIA STEWARDS: 5 SECOND TIME PENALTY FOR CAR 30 (LAW) - TRACK LIMITS",
+        "lap": 40,
+        "category": "Other"
+      },
+      {
+        "message": "FIA STEWARDS: 5 SECOND TIME PENALTY FOR CAR 30 (LAW) - TRACK LIMITS",
+        "lap": 40,
+        "category": "Steward Decision"
+      },
+      {
+        "message": "FIA STEWARDS: INCIDENT INVOLVING CAR 23 (ALB) UNDER INVESTIGATION - TRACK LIMITS",
+        "lap": 43,
+        "category": "Steward Decision"
+      },
+      {
+        "message": "FIA STEWARDS: 5 SECOND TIME PENALTY FOR CAR 23 (ALB) - TRACK LIMITS",
+        "lap": 43,
+        "category": "Other"
+      },
+      {
+        "message": "FIA STEWARDS: 5 SECOND TIME PENALTY FOR CAR 23 (ALB) - TRACK LIMITS",
+        "lap": 43,
+        "category": "Steward Decision"
+      },
+      {
+        "message": "FIA STEWARDS: PENALTY SERVED - 5 SECOND TIME PENALTY FOR CAR 23 (ALB) - TRACK LIMITS",
+        "lap": 46,
+        "category": "Other"
+      },
+      {
+        "message": "FIA STEWARDS: PENALTY SERVED - 5 SECOND TIME PENALTY FOR CAR 23 (ALB) - TRACK LIMITS",
+        "lap": 46,
+        "category": "Steward Decision"
+      },
+      {
+        "message": "FIA STEWARDS: TURN 6 INCIDENT INVOLVING CAR 1 (NOR) UNDER INVESTIGATION - LEAVING THE TRACK AND GAINING AN ADVANTAGE (18:28:59)",
+        "lap": 58,
+        "category": "Steward Decision"
+      },
+      {
+        "message": "FIA STEWARDS: TURN 6 INCIDENT INVOLVING CAR 1 (NOR) WILL BE INVESTIGATED AFTER THE RACE - LEAVING THE TRACK AND GAINING AN ADVANTAGE (18:28:59)",
+        "lap": 58,
+        "category": "Steward Decision"
+      }
+    ]
   },
   "penaltyWatch": {
     "high_risk_drivers": [],
