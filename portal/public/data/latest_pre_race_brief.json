@@ -4,7 +4,7 @@
   "raceName": "Abu Dhabi Grand Prix",
   "circuitName": "Yas Marina Circuit",
   "date": "2026-12-06",
-  "generatedAt": "2026-12-06T22:39:12.628557",
+  "generatedAt": "2026-12-07T04:00:49.112971",
   "facts": [
     {
       "topic": "Championship Stakes",
@@ -71,7 +71,7 @@
     {
       "position": "3",
       "positionText": "3",
-      "points": "292",
+      "points": "294",
       "wins": "3",
       "Driver": {
         "driverId": "russell",
@@ -95,7 +95,7 @@
     {
       "position": "4",
       "positionText": "4",
-      "points": "286",
+      "points": "284",
       "wins": "3",
       "Driver": {
         "driverId": "norris",
@@ -141,5 +141,5 @@
       ]
     }
   ],
-  "markdown": "# \ud83c\udfce\ufe0f F1 PRE-RACE BRIEFING: ABU DHABI GRAND PRIX\n**Location**: Yas Marina Circuit | **Date**: 2026-12-06\n\n> *Deterministic Data Brief for the Abu Dhabi Grand Prix*\n\n---\n\n### \ud83d\udccc KEY WEEKEND HIGHLIGHTS & STRATEGY FORECAST\n- **[Title Race] Championship Stakes** (*101 Pts Gap*)\n  Antonelli leads Verstappen by 101 points in the World Drivers' Championship heading into Abu Dhabi Grand Prix.\n\n### \u26a0\ufe0f DRIVER PENALTY & LICENSE WATCH\nPenalty points data unavailable.\n\n### \ud83c\udfc6 CURRENT CHAMPIONSHIP TOP 5\n1. **Andrea Kimi Antonelli** (Mercedes) - 442 Pts (10 Wins)\n2. **Max Verstappen** (Red Bull) - 341 Pts (5 Wins)\n3. **George Russell** (Mercedes) - 292 Pts (3 Wins)\n4. **Lando Norris** (McLaren) - 286 Pts (3 Wins)\n5. **Lewis Hamilton** (Ferrari) - 283 Pts (1 Wins)\n"
+  "markdown": "# \ud83c\udfce\ufe0f F1 PRE-RACE BRIEFING: ABU DHABI GRAND PRIX\n**Location**: Yas Marina Circuit | **Date**: 2026-12-06\n\n> *Deterministic Data Brief for the Abu Dhabi Grand Prix*\n\n---\n\n### \ud83d\udccc KEY WEEKEND HIGHLIGHTS & STRATEGY FORECAST\n- **[Title Race] Championship Stakes** (*101 Pts Gap*)\n  Antonelli leads Verstappen by 101 points in the World Drivers' Championship heading into Abu Dhabi Grand Prix.\n\n### \u26a0\ufe0f DRIVER PENALTY & LICENSE WATCH\nPenalty points data unavailable.\n\n### \ud83c\udfc6 CURRENT CHAMPIONSHIP TOP 5\n1. **Andrea Kimi Antonelli** (Mercedes) - 442 Pts (10 Wins)\n2. **Max Verstappen** (Red Bull) - 341 Pts (5 Wins)\n3. **George Russell** (Mercedes) - 294 Pts (3 Wins)\n4. **Lando Norris** (McLaren) - 284 Pts (3 Wins)\n5. **Lewis Hamilton** (Ferrari) - 283 Pts (1 Wins)\n"
 }

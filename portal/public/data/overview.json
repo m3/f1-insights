@@ -1,21 +1,22 @@
 {
   "schema_version": "5.0",
-  "updatedAt": "2026-12-07T02:30:08.565686Z",
+  "updatedAt": "2026-12-07T04:00:49.688327Z",
   "timeline": {
     "format": "standard",
     "macroState": "POST_SESSION",
     "sessionType": "MainRace",
     "dataStatus": "PROCESSING",
-    "lastUpdatedUtc": "2026-12-06T22:39:12.637947Z",
+    "lastUpdatedUtc": "2026-12-07T04:00:49.114232Z",
     "nextSession": null
   },
   "provenance": {
     "sources": [
       "JolpicaErgast",
-      "FastF1",
-      "OpenMeteo",
-      "SocialMediaRadar"
+      "TracingInsights",
+      "OpenMeteo"
     ],
+    "tracingInsightsCommit": null,
+    "tracingInsightsSessions": [],
     "confidence": 1.0,
     "status": "available",
     "is_synthetic": false
@@ -922,7 +923,7 @@
     {
       "position": "3",
       "positionText": "3",
-      "points": "292",
+      "points": "294",
       "wins": "3",
       "Driver": {
         "driverId": "russell",
@@ -946,7 +947,7 @@
     {
       "position": "4",
       "positionText": "4",
-      "points": "286",
+      "points": "284",
       "wins": "3",
       "Driver": {
         "driverId": "norris",
@@ -1482,7 +1483,7 @@
     {
       "position": "1",
       "positionText": "1",
-      "points": "734",
+      "points": "736",
       "wins": "13",
       "Constructor": {
         "constructorId": "mercedes",
@@ -1506,18 +1507,6 @@
     {
       "position": "3",
       "positionText": "3",
-      "points": "486",
-      "wins": "3",
-      "Constructor": {
-        "constructorId": "mclaren",
-        "url": "https://en.wikipedia.org/wiki/McLaren",
-        "name": "McLaren",
-        "nationality": "British"
-      }
-    },
-    {
-      "position": "4",
-      "positionText": "4",
       "points": "485",
       "wins": "5",
       "Constructor": {
@@ -1525,6 +1514,18 @@
         "url": "https://en.wikipedia.org/wiki/Red_Bull_Racing",
         "name": "Red Bull",
         "nationality": "Austrian"
+      }
+    },
+    {
+      "position": "4",
+      "positionText": "4",
+      "points": "484",
+      "wins": "3",
+      "Constructor": {
+        "constructorId": "mclaren",
+        "url": "https://en.wikipedia.org/wiki/McLaren",
+        "name": "McLaren",
+        "nationality": "British"
       }
     },
     {
@@ -1618,7 +1619,7 @@
     "raceName": "Abu Dhabi Grand Prix",
     "circuitName": "Yas Marina Circuit",
     "date": "2026-12-06",
-    "generatedAt": "2026-12-06T22:39:12.628557",
+    "generatedAt": "2026-12-07T04:00:49.112971",
     "facts": [
       {
         "topic": "Championship Stakes",
@@ -1685,7 +1686,7 @@
       {
         "position": "3",
         "positionText": "3",
-        "points": "292",
+        "points": "294",
         "wins": "3",
         "Driver": {
           "driverId": "russell",
@@ -1709,7 +1710,7 @@
       {
         "position": "4",
         "positionText": "4",
-        "points": "286",
+        "points": "284",
         "wins": "3",
         "Driver": {
           "driverId": "norris",
@@ -1755,7 +1756,7 @@
         ]
       }
     ],
-    "markdown": "# \ud83c\udfce\ufe0f F1 PRE-RACE BRIEFING: ABU DHABI GRAND PRIX\n**Location**: Yas Marina Circuit | **Date**: 2026-12-06\n\n> *Deterministic Data Brief for the Abu Dhabi Grand Prix*\n\n---\n\n### \ud83d\udccc KEY WEEKEND HIGHLIGHTS & STRATEGY FORECAST\n- **[Title Race] Championship Stakes** (*101 Pts Gap*)\n  Antonelli leads Verstappen by 101 points in the World Drivers' Championship heading into Abu Dhabi Grand Prix.\n\n### \u26a0\ufe0f DRIVER PENALTY & LICENSE WATCH\nPenalty points data unavailable.\n\n### \ud83c\udfc6 CURRENT CHAMPIONSHIP TOP 5\n1. **Andrea Kimi Antonelli** (Mercedes) - 442 Pts (10 Wins)\n2. **Max Verstappen** (Red Bull) - 341 Pts (5 Wins)\n3. **George Russell** (Mercedes) - 292 Pts (3 Wins)\n4. **Lando Norris** (McLaren) - 286 Pts (3 Wins)\n5. **Lewis Hamilton** (Ferrari) - 283 Pts (1 Wins)\n"
+    "markdown": "# \ud83c\udfce\ufe0f F1 PRE-RACE BRIEFING: ABU DHABI GRAND PRIX\n**Location**: Yas Marina Circuit | **Date**: 2026-12-06\n\n> *Deterministic Data Brief for the Abu Dhabi Grand Prix*\n\n---\n\n### \ud83d\udccc KEY WEEKEND HIGHLIGHTS & STRATEGY FORECAST\n- **[Title Race] Championship Stakes** (*101 Pts Gap*)\n  Antonelli leads Verstappen by 101 points in the World Drivers' Championship heading into Abu Dhabi Grand Prix.\n\n### \u26a0\ufe0f DRIVER PENALTY & LICENSE WATCH\nPenalty points data unavailable.\n\n### \ud83c\udfc6 CURRENT CHAMPIONSHIP TOP 5\n1. **Andrea Kimi Antonelli** (Mercedes) - 442 Pts (10 Wins)\n2. **Max Verstappen** (Red Bull) - 341 Pts (5 Wins)\n3. **George Russell** (Mercedes) - 294 Pts (3 Wins)\n4. **Lando Norris** (McLaren) - 284 Pts (3 Wins)\n5. **Lewis Hamilton** (Ferrari) - 283 Pts (1 Wins)\n"
   },
   "latestPostBrief": {
     "type": "POST_RACE",
@@ -1763,7 +1764,7 @@
     "raceName": "Abu Dhabi Grand Prix",
     "circuitName": "Yas Marina Circuit",
     "date": "2026-12-06",
-    "generatedAt": "2026-12-06T22:39:12.637019",
+    "generatedAt": "2026-12-07T04:00:49.113551",
     "facts": [],
     "teammateBattles": [
       {
@@ -1840,7 +1841,7 @@
       {
         "position": "3",
         "positionText": "3",
-        "points": "292",
+        "points": "294",
         "wins": "3",
         "Driver": {
           "driverId": "russell",
@@ -1864,7 +1865,7 @@
       {
         "position": "4",
         "positionText": "4",
-        "points": "286",
+        "points": "284",
         "wins": "3",
         "Driver": {
           "driverId": "norris",
@@ -2425,232 +2426,5 @@
       },
       "Q1": "1:26.994"
     }
-  ],
-  "socialSentiment": {
-    "version": "2026.3",
-    "overallSentiment": "POSITIVE",
-    "sentimentScore": 67,
-    "monitoredAccountsCount": 11,
-    "youtubeSourcesCount": 5,
-    "trendingHashtags": [
-      "#HungarianGrandPrix",
-      "#F1",
-      "#F12026",
-      "#Formula1",
-      "#TechF1"
-    ],
-    "keywords": {
-      "technical": [
-        "telemetry",
-        "floor upgrade",
-        "sidepod undercut",
-        "tyre degradation",
-        "MGU-K",
-        "active aerodynamics",
-        "driving technique",
-        "corner entry speed"
-      ],
-      "regulatory": [
-        "stewards decision",
-        "track limits",
-        "penalty points",
-        "cost cap",
-        "FIA summons"
-      ],
-      "live_coverage": [
-        "watchalong",
-        "live timing",
-        "FP1 commentary",
-        "quali reaction",
-        "race commentary"
-      ]
-    },
-    "youtubeSources": [
-      {
-        "channel_name": "F1 Gamer",
-        "handle": "@F1Gamer",
-        "focus": "Live Race/Qualifying Commentary & Real-Time Data Watchalongs"
-      },
-      {
-        "channel_name": "Peter Windsor",
-        "handle": "@peterwindsor",
-        "focus": "Grand Prix Debriefs & Driver Technique Analysis"
-      },
-      {
-        "channel_name": "Donut - Up to Speed",
-        "handle": "@donut",
-        "focus": "Automotive & Motorsport History/Deep Dives"
-      },
-      {
-        "channel_name": "Brrrake F1",
-        "handle": "@brrrake",
-        "focus": "Telemetry & Engineer Reaction"
-      },
-      {
-        "channel_name": "Autosport",
-        "handle": "@autosport",
-        "focus": "Technical Upgrades & Paddock Debriefs"
-      }
-    ],
-    "driverSentimentRanking": [
-      {
-        "driver": "Lando Norris",
-        "code": "NOR",
-        "handle": "LandoNorris",
-        "team": "McLaren",
-        "score": 77,
-        "sentiment": "Mixed",
-        "buzz": "Monitored engagement around @LandoNorris"
-      },
-      {
-        "driver": "Oscar Piastri",
-        "code": "PIA",
-        "handle": "OscarPiastri",
-        "team": "McLaren",
-        "score": 73,
-        "sentiment": "Mixed",
-        "buzz": "Monitored engagement around @OscarPiastri"
-      },
-      {
-        "driver": "Charles Leclerc",
-        "code": "LEC",
-        "handle": "Charles_Leclerc",
-        "team": "Ferrari",
-        "score": 69,
-        "sentiment": "Mixed",
-        "buzz": "Monitored engagement around @Charles_Leclerc"
-      },
-      {
-        "driver": "Lewis Hamilton",
-        "code": "HAM",
-        "handle": "LewisHamilton",
-        "team": "Ferrari",
-        "score": 65,
-        "sentiment": "Mixed",
-        "buzz": "Monitored engagement around @LewisHamilton"
-      },
-      {
-        "driver": "Max Verstappen",
-        "code": "VER",
-        "handle": "Max33Verstappen",
-        "team": "Red Bull",
-        "score": 61,
-        "sentiment": "Mixed",
-        "buzz": "Monitored engagement around @Max33Verstappen"
-      },
-      {
-        "driver": "Liam Lawson",
-        "code": "LAW",
-        "handle": "LiamLawson30",
-        "team": "Red Bull",
-        "score": 57,
-        "sentiment": "Mixed",
-        "buzz": "Monitored engagement around @LiamLawson30"
-      }
-    ],
-    "breakingNewsTweets": [
-      {
-        "author": "Yahoo Sports",
-        "handle": "NewsRadar",
-        "type": "Media Outlet",
-        "weight": 0.8,
-        "text": "F1: How to Watch and Stream the 2025 Hungarian Grand Prix - Yahoo Sports",
-        "likes": "N/A",
-        "retweets": "N/A",
-        "time": "Sun, 06 Dec 2026 02:29:53 GMT"
-      },
-      {
-        "author": "Formula 1",
-        "handle": "NewsRadar",
-        "type": "Media Outlet",
-        "weight": 0.8,
-        "text": "Norris beats Verstappen and Antonelli to victory in Hungary - Formula 1",
-        "likes": "N/A",
-        "retweets": "N/A",
-        "time": "Sun, 26 Jul 2026 07:00:00 GMT"
-      },
-      {
-        "author": "McLaren.com",
-        "handle": "NewsRadar",
-        "type": "Media Outlet",
-        "weight": 0.8,
-        "text": "2026 HUNGARIAN GRAND PRIX \u2013 RACE REPORT - McLaren.com",
-        "likes": "N/A",
-        "retweets": "N/A",
-        "time": "Sun, 26 Jul 2026 07:00:00 GMT"
-      },
-      {
-        "author": "Forbes",
-        "handle": "NewsRadar",
-        "type": "Media Outlet",
-        "weight": 0.8,
-        "text": "Starting Grid For The 2026 F1 Hungarian Grand Prix After Penalties - Forbes",
-        "likes": "N/A",
-        "retweets": "N/A",
-        "time": "Sat, 25 Jul 2026 07:00:00 GMT"
-      },
-      {
-        "author": "Formula 1",
-        "handle": "NewsRadar",
-        "type": "Media Outlet",
-        "weight": 0.8,
-        "text": "What is the weather forecast for the 2026 Hungarian Grand Prix? - Formula 1",
-        "likes": "N/A",
-        "retweets": "N/A",
-        "time": "Wed, 22 Jul 2026 07:00:00 GMT"
-      }
-    ],
-    "xTracksideFeed": [
-      {
-        "author": "Yahoo Sports",
-        "handle": "NewsRadar",
-        "type": "Media Outlet",
-        "weight": 0.8,
-        "text": "F1: How to Watch and Stream the 2025 Hungarian Grand Prix - Yahoo Sports",
-        "likes": "N/A",
-        "retweets": "N/A",
-        "time": "Sun, 06 Dec 2026 02:29:53 GMT"
-      },
-      {
-        "author": "Formula 1",
-        "handle": "NewsRadar",
-        "type": "Media Outlet",
-        "weight": 0.8,
-        "text": "Norris beats Verstappen and Antonelli to victory in Hungary - Formula 1",
-        "likes": "N/A",
-        "retweets": "N/A",
-        "time": "Sun, 26 Jul 2026 07:00:00 GMT"
-      },
-      {
-        "author": "McLaren.com",
-        "handle": "NewsRadar",
-        "type": "Media Outlet",
-        "weight": 0.8,
-        "text": "2026 HUNGARIAN GRAND PRIX \u2013 RACE REPORT - McLaren.com",
-        "likes": "N/A",
-        "retweets": "N/A",
-        "time": "Sun, 26 Jul 2026 07:00:00 GMT"
-      },
-      {
-        "author": "Forbes",
-        "handle": "NewsRadar",
-        "type": "Media Outlet",
-        "weight": 0.8,
-        "text": "Starting Grid For The 2026 F1 Hungarian Grand Prix After Penalties - Forbes",
-        "likes": "N/A",
-        "retweets": "N/A",
-        "time": "Sat, 25 Jul 2026 07:00:00 GMT"
-      },
-      {
-        "author": "Formula 1",
-        "handle": "NewsRadar",
-        "type": "Media Outlet",
-        "weight": 0.8,
-        "text": "What is the weather forecast for the 2026 Hungarian Grand Prix? - Formula 1",
-        "likes": "N/A",
-        "retweets": "N/A",
-        "time": "Wed, 22 Jul 2026 07:00:00 GMT"
-      }
-    ]
-  }
+  ]
 }
