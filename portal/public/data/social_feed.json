@@ -5,7 +5,7 @@
   "monitoredAccountsCount": 11,
   "youtubeSourcesCount": 5,
   "trendingHashtags": [
-    "#AbuDhabiGrandPrix",
+    "#HungarianGrandPrix",
     "#F1",
     "#F12026",
     "#Formula1",
@@ -122,106 +122,106 @@
   ],
   "breakingNewsTweets": [
     {
-      "author": "Page Six",
+      "author": "Yahoo Sports",
       "handle": "NewsRadar",
       "type": "Media Outlet",
       "weight": 0.8,
-      "text": "Kim Kardashian\u2019s kids match in all white for Lewis Hamilton\u2019s Abu Dhabi Grand Prix Race - Page Six",
+      "text": "F1: How to Watch and Stream the 2025 Hungarian Grand Prix - Yahoo Sports",
       "likes": "N/A",
       "retweets": "N/A",
-      "time": "Sun, 06 Dec 2026 21:31:00 GMT"
-    },
-    {
-      "author": "Yahoo",
-      "handle": "NewsRadar",
-      "type": "Media Outlet",
-      "weight": 0.8,
-      "text": "Kim Kardashian Stuns in Lewis Hamilton\u2019s Ferrari in New Abu Dhabi Grand Prix Photos - Yahoo",
-      "likes": "N/A",
-      "retweets": "N/A",
-      "time": "Tue, 08 Dec 2026 15:30:20 GMT"
-    },
-    {
-      "author": "WWD",
-      "handle": "NewsRadar",
-      "type": "Media Outlet",
-      "weight": 0.8,
-      "text": "Kim Kardashian Turns the F1 Abu Dhabi Grand Prix Into a Family Affair Coordinating Shoes With Her Kids - WWD",
-      "likes": "N/A",
-      "retweets": "N/A",
-      "time": "Mon, 07 Dec 2026 21:57:53 GMT"
+      "time": "Sun, 06 Dec 2026 02:29:53 GMT"
     },
     {
       "author": "Formula 1",
       "handle": "NewsRadar",
       "type": "Media Outlet",
       "weight": 0.8,
-      "text": "Verstappen storms to sensational victory in Abu Dhabi - Formula 1",
+      "text": "Norris beats Verstappen and Antonelli to victory in Hungary - Formula 1",
       "likes": "N/A",
       "retweets": "N/A",
-      "time": "Sun, 06 Dec 2026 14:52:00 GMT"
+      "time": "Sun, 26 Jul 2026 07:00:00 GMT"
     },
     {
-      "author": "ESPN",
+      "author": "McLaren.com",
       "handle": "NewsRadar",
       "type": "Media Outlet",
       "weight": 0.8,
-      "text": "McLaren suffer $9m blow after Lando Norris' time penalty drops team to P4 - ESPN",
+      "text": "2026 HUNGARIAN GRAND PRIX \u2013 RACE REPORT - McLaren.com",
       "likes": "N/A",
       "retweets": "N/A",
-      "time": "Sun, 06 Dec 2026 18:32:00 GMT"
+      "time": "Sun, 26 Jul 2026 07:00:00 GMT"
+    },
+    {
+      "author": "Forbes",
+      "handle": "NewsRadar",
+      "type": "Media Outlet",
+      "weight": 0.8,
+      "text": "Starting Grid For The 2026 F1 Hungarian Grand Prix After Penalties - Forbes",
+      "likes": "N/A",
+      "retweets": "N/A",
+      "time": "Sat, 25 Jul 2026 07:00:00 GMT"
+    },
+    {
+      "author": "Formula 1",
+      "handle": "NewsRadar",
+      "type": "Media Outlet",
+      "weight": 0.8,
+      "text": "What is the weather forecast for the 2026 Hungarian Grand Prix? - Formula 1",
+      "likes": "N/A",
+      "retweets": "N/A",
+      "time": "Wed, 22 Jul 2026 07:00:00 GMT"
     }
   ],
   "xTracksideFeed": [
     {
-      "author": "Page Six",
+      "author": "Yahoo Sports",
       "handle": "NewsRadar",
       "type": "Media Outlet",
       "weight": 0.8,
-      "text": "Kim Kardashian\u2019s kids match in all white for Lewis Hamilton\u2019s Abu Dhabi Grand Prix Race - Page Six",
+      "text": "F1: How to Watch and Stream the 2025 Hungarian Grand Prix - Yahoo Sports",
       "likes": "N/A",
       "retweets": "N/A",
-      "time": "Sun, 06 Dec 2026 21:31:00 GMT"
-    },
-    {
-      "author": "Yahoo",
-      "handle": "NewsRadar",
-      "type": "Media Outlet",
-      "weight": 0.8,
-      "text": "Kim Kardashian Stuns in Lewis Hamilton\u2019s Ferrari in New Abu Dhabi Grand Prix Photos - Yahoo",
-      "likes": "N/A",
-      "retweets": "N/A",
-      "time": "Tue, 08 Dec 2026 15:30:20 GMT"
-    },
-    {
-      "author": "WWD",
-      "handle": "NewsRadar",
-      "type": "Media Outlet",
-      "weight": 0.8,
-      "text": "Kim Kardashian Turns the F1 Abu Dhabi Grand Prix Into a Family Affair Coordinating Shoes With Her Kids - WWD",
-      "likes": "N/A",
-      "retweets": "N/A",
-      "time": "Mon, 07 Dec 2026 21:57:53 GMT"
+      "time": "Sun, 06 Dec 2026 02:29:53 GMT"
     },
     {
       "author": "Formula 1",
       "handle": "NewsRadar",
       "type": "Media Outlet",
       "weight": 0.8,
-      "text": "Verstappen storms to sensational victory in Abu Dhabi - Formula 1",
+      "text": "Norris beats Verstappen and Antonelli to victory in Hungary - Formula 1",
       "likes": "N/A",
       "retweets": "N/A",
-      "time": "Sun, 06 Dec 2026 14:52:00 GMT"
+      "time": "Sun, 26 Jul 2026 07:00:00 GMT"
     },
     {
-      "author": "ESPN",
+      "author": "McLaren.com",
       "handle": "NewsRadar",
       "type": "Media Outlet",
       "weight": 0.8,
-      "text": "McLaren suffer $9m blow after Lando Norris' time penalty drops team to P4 - ESPN",
+      "text": "2026 HUNGARIAN GRAND PRIX \u2013 RACE REPORT - McLaren.com",
       "likes": "N/A",
       "retweets": "N/A",
-      "time": "Sun, 06 Dec 2026 18:32:00 GMT"
+      "time": "Sun, 26 Jul 2026 07:00:00 GMT"
+    },
+    {
+      "author": "Forbes",
+      "handle": "NewsRadar",
+      "type": "Media Outlet",
+      "weight": 0.8,
+      "text": "Starting Grid For The 2026 F1 Hungarian Grand Prix After Penalties - Forbes",
+      "likes": "N/A",
+      "retweets": "N/A",
+      "time": "Sat, 25 Jul 2026 07:00:00 GMT"
+    },
+    {
+      "author": "Formula 1",
+      "handle": "NewsRadar",
+      "type": "Media Outlet",
+      "weight": 0.8,
+      "text": "What is the weather forecast for the 2026 Hungarian Grand Prix? - Formula 1",
+      "likes": "N/A",
+      "retweets": "N/A",
+      "time": "Wed, 22 Jul 2026 07:00:00 GMT"
     }
   ]
 }
