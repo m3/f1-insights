@@ -1,11 +1,11 @@
 {
   "version": "2026.3",
   "overallSentiment": "POSITIVE",
-  "sentimentScore": 67,
+  "sentimentScore": 64,
   "monitoredAccountsCount": 11,
   "youtubeSourcesCount": 5,
   "trendingHashtags": [
-    "#HungarianGrandPrix",
+    "#AbuDhabiGrandPrix",
     "#F1",
     "#F12026",
     "#Formula1",
@@ -70,7 +70,7 @@
       "code": "NOR",
       "handle": "LandoNorris",
       "team": "McLaren",
-      "score": 77,
+      "score": 74,
       "sentiment": "Mixed",
       "buzz": "Monitored engagement around @LandoNorris"
     },
@@ -79,7 +79,7 @@
       "code": "PIA",
       "handle": "OscarPiastri",
       "team": "McLaren",
-      "score": 73,
+      "score": 70,
       "sentiment": "Mixed",
       "buzz": "Monitored engagement around @OscarPiastri"
     },
@@ -88,7 +88,7 @@
       "code": "LEC",
       "handle": "Charles_Leclerc",
       "team": "Ferrari",
-      "score": 69,
+      "score": 66,
       "sentiment": "Mixed",
       "buzz": "Monitored engagement around @Charles_Leclerc"
     },
@@ -97,7 +97,7 @@
       "code": "HAM",
       "handle": "LewisHamilton",
       "team": "Ferrari",
-      "score": 65,
+      "score": 62,
       "sentiment": "Mixed",
       "buzz": "Monitored engagement around @LewisHamilton"
     },
@@ -106,7 +106,7 @@
       "code": "VER",
       "handle": "Max33Verstappen",
       "team": "Red Bull",
-      "score": 61,
+      "score": 58,
       "sentiment": "Mixed",
       "buzz": "Monitored engagement around @Max33Verstappen"
     },
@@ -115,113 +115,113 @@
       "code": "LAW",
       "handle": "LiamLawson30",
       "team": "Red Bull",
-      "score": 57,
+      "score": 54,
       "sentiment": "Mixed",
       "buzz": "Monitored engagement around @LiamLawson30"
     }
   ],
   "breakingNewsTweets": [
     {
-      "author": "Yahoo Sports",
+      "author": "Crash.net",
       "handle": "NewsRadar",
       "type": "Media Outlet",
       "weight": 0.8,
-      "text": "F1: How to Watch and Stream the 2025 Hungarian Grand Prix - Yahoo Sports",
+      "text": "Max Verstappen apology before Abu Dhabi GP revealed by outgoing F1 race engineer Gianpiero Lambiase - Crash.net",
       "likes": "N/A",
       "retweets": "N/A",
-      "time": "Sun, 06 Dec 2026 02:29:53 GMT"
+      "time": "Thu, 10 Dec 2026 09:54:32 GMT"
+    },
+    {
+      "author": "Motorsport.com",
+      "handle": "NewsRadar",
+      "type": "Media Outlet",
+      "weight": 0.8,
+      "text": "Gianpiero Lambiase on what he will miss most about \u201crelentless\u201d Max Verstappen - Motorsport.com",
+      "likes": "N/A",
+      "retweets": "N/A",
+      "time": "Thu, 10 Dec 2026 19:00:02 GMT"
     },
     {
       "author": "Formula 1",
       "handle": "NewsRadar",
       "type": "Media Outlet",
       "weight": 0.8,
-      "text": "Norris beats Verstappen and Antonelli to victory in Hungary - Formula 1",
+      "text": "'Encapsulated everything that we've been through' \u2013 Lambiase reflects on final win with Verstappen - Formula 1",
       "likes": "N/A",
       "retweets": "N/A",
-      "time": "Sun, 26 Jul 2026 07:00:00 GMT"
+      "time": "Tue, 08 Dec 2026 10:27:00 GMT"
     },
     {
-      "author": "Formula 1 Las Vegas Grand Prix",
+      "author": "Formula 1",
       "handle": "NewsRadar",
       "type": "Media Outlet",
       "weight": 0.8,
-      "text": "Formula 1 2027 Season - Formula 1 Las Vegas Grand Prix",
+      "text": "McLaren lodge petition against Norris\u2019 Abu Dhabi penalty - Formula 1",
       "likes": "N/A",
       "retweets": "N/A",
-      "time": "Wed, 09 Dec 2026 22:31:15 GMT"
+      "time": "Tue, 08 Dec 2026 21:05:00 GMT"
     },
     {
-      "author": "McLaren.com",
+      "author": "BBC",
       "handle": "NewsRadar",
       "type": "Media Outlet",
       "weight": 0.8,
-      "text": "2026 HUNGARIAN GRAND PRIX \u2013 RACE REPORT - McLaren.com",
+      "text": "F1: McLaren seek to overturn Lando Norris' five-second penalty at Abu Dhabi Grand Prix - BBC",
       "likes": "N/A",
       "retweets": "N/A",
-      "time": "Sun, 26 Jul 2026 07:00:00 GMT"
-    },
-    {
-      "author": "Forbes",
-      "handle": "NewsRadar",
-      "type": "Media Outlet",
-      "weight": 0.8,
-      "text": "Starting Grid For The 2026 F1 Hungarian Grand Prix After Penalties - Forbes",
-      "likes": "N/A",
-      "retweets": "N/A",
-      "time": "Sat, 25 Jul 2026 07:00:00 GMT"
+      "time": "Tue, 08 Dec 2026 20:53:55 GMT"
     }
   ],
   "xTracksideFeed": [
     {
-      "author": "Yahoo Sports",
+      "author": "Crash.net",
       "handle": "NewsRadar",
       "type": "Media Outlet",
       "weight": 0.8,
-      "text": "F1: How to Watch and Stream the 2025 Hungarian Grand Prix - Yahoo Sports",
+      "text": "Max Verstappen apology before Abu Dhabi GP revealed by outgoing F1 race engineer Gianpiero Lambiase - Crash.net",
       "likes": "N/A",
       "retweets": "N/A",
-      "time": "Sun, 06 Dec 2026 02:29:53 GMT"
+      "time": "Thu, 10 Dec 2026 09:54:32 GMT"
+    },
+    {
+      "author": "Motorsport.com",
+      "handle": "NewsRadar",
+      "type": "Media Outlet",
+      "weight": 0.8,
+      "text": "Gianpiero Lambiase on what he will miss most about \u201crelentless\u201d Max Verstappen - Motorsport.com",
+      "likes": "N/A",
+      "retweets": "N/A",
+      "time": "Thu, 10 Dec 2026 19:00:02 GMT"
     },
     {
       "author": "Formula 1",
       "handle": "NewsRadar",
       "type": "Media Outlet",
       "weight": 0.8,
-      "text": "Norris beats Verstappen and Antonelli to victory in Hungary - Formula 1",
+      "text": "'Encapsulated everything that we've been through' \u2013 Lambiase reflects on final win with Verstappen - Formula 1",
       "likes": "N/A",
       "retweets": "N/A",
-      "time": "Sun, 26 Jul 2026 07:00:00 GMT"
+      "time": "Tue, 08 Dec 2026 10:27:00 GMT"
     },
     {
-      "author": "Formula 1 Las Vegas Grand Prix",
+      "author": "Formula 1",
       "handle": "NewsRadar",
       "type": "Media Outlet",
       "weight": 0.8,
-      "text": "Formula 1 2027 Season - Formula 1 Las Vegas Grand Prix",
+      "text": "McLaren lodge petition against Norris\u2019 Abu Dhabi penalty - Formula 1",
       "likes": "N/A",
       "retweets": "N/A",
-      "time": "Wed, 09 Dec 2026 22:31:15 GMT"
+      "time": "Tue, 08 Dec 2026 21:05:00 GMT"
     },
     {
-      "author": "McLaren.com",
+      "author": "BBC",
       "handle": "NewsRadar",
       "type": "Media Outlet",
       "weight": 0.8,
-      "text": "2026 HUNGARIAN GRAND PRIX \u2013 RACE REPORT - McLaren.com",
+      "text": "F1: McLaren seek to overturn Lando Norris' five-second penalty at Abu Dhabi Grand Prix - BBC",
       "likes": "N/A",
       "retweets": "N/A",
-      "time": "Sun, 26 Jul 2026 07:00:00 GMT"
-    },
-    {
-      "author": "Forbes",
-      "handle": "NewsRadar",
-      "type": "Media Outlet",
-      "weight": 0.8,
-      "text": "Starting Grid For The 2026 F1 Hungarian Grand Prix After Penalties - Forbes",
-      "likes": "N/A",
-      "retweets": "N/A",
-      "time": "Sat, 25 Jul 2026 07:00:00 GMT"
+      "time": "Tue, 08 Dec 2026 20:53:55 GMT"
     }
   ]
 }
