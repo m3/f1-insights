@@ -5,7 +5,7 @@
   "monitoredAccountsCount": 11,
   "youtubeSourcesCount": 5,
   "trendingHashtags": [
-    "#AbuDhabiGrandPrix",
+    "#HungarianGrandPrix",
     "#F1",
     "#F12026",
     "#Formula1",
@@ -122,106 +122,106 @@
   ],
   "breakingNewsTweets": [
     {
-      "author": "BBC",
+      "author": "Formula 1",
       "handle": "NewsRadar",
       "type": "Media Outlet",
       "weight": 0.8,
-      "text": "FIA rejects McLaren bid to overturn Lando Norris' Abu Dhabi Grand Prix penalty - BBC",
+      "text": "Norris beats Verstappen and Antonelli to victory in Hungary - Formula 1",
       "likes": "N/A",
       "retweets": "N/A",
-      "time": "Sat, 12 Dec 2026 11:27:56 GMT"
+      "time": "Sun, 26 Jul 2026 07:00:00 GMT"
     },
     {
-      "author": "Motorsport.com",
+      "author": "McLaren.com",
       "handle": "NewsRadar",
       "type": "Media Outlet",
       "weight": 0.8,
-      "text": "Haas\u2019s 2027 upside-down rear wing prototype worked so well it made an early race debut - Motorsport.com",
+      "text": "2026 HUNGARIAN GRAND PRIX \u2013 RACE REPORT - McLaren.com",
       "likes": "N/A",
       "retweets": "N/A",
-      "time": "Sat, 12 Dec 2026 17:01:31 GMT"
+      "time": "Sun, 26 Jul 2026 07:00:00 GMT"
+    },
+    {
+      "author": "AutoRacing1.com",
+      "handle": "NewsRadar",
+      "type": "Media Outlet",
+      "weight": 0.8,
+      "text": "Formula 1 Rumor: Stella to replace Vasseur and Lambiase to replace Stella - AutoRacing1.com",
+      "likes": "N/A",
+      "retweets": "N/A",
+      "time": "Mon, 14 Dec 2026 18:06:28 GMT"
     },
     {
       "author": "Formula 1",
       "handle": "NewsRadar",
       "type": "Media Outlet",
       "weight": 0.8,
-      "text": "What makes the Abu Dhabi Grand Prix special \u2013 and why you should see it - Formula 1",
+      "text": "What is the weather forecast for the Hungarian Grand Prix? - Formula 1",
       "likes": "N/A",
       "retweets": "N/A",
-      "time": "Thu, 10 Dec 2026 20:39:10 GMT"
+      "time": "Wed, 22 Jul 2026 07:00:00 GMT"
     },
     {
-      "author": "Autoweek",
+      "author": "Formula 1",
       "handle": "NewsRadar",
       "type": "Media Outlet",
       "weight": 0.8,
-      "text": "F1 Ferrari Boss Vasseur Quits After Another Championship Miss - Autoweek",
+      "text": "CIRCUIT GUIDE: Everything you need to know about the Hungaroring - Formula 1",
       "likes": "N/A",
       "retweets": "N/A",
-      "time": "Mon, 14 Dec 2026 10:42:00 GMT"
-    },
-    {
-      "author": "Motorsport.com",
-      "handle": "NewsRadar",
-      "type": "Media Outlet",
-      "weight": 0.8,
-      "text": "Kimi Antonelli\u2019s record-breaking F1 season in numbers - Motorsport.com",
-      "likes": "N/A",
-      "retweets": "N/A",
-      "time": "Mon, 14 Dec 2026 08:11:16 GMT"
+      "time": "Thu, 23 Jul 2026 07:00:00 GMT"
     }
   ],
   "xTracksideFeed": [
     {
-      "author": "BBC",
+      "author": "Formula 1",
       "handle": "NewsRadar",
       "type": "Media Outlet",
       "weight": 0.8,
-      "text": "FIA rejects McLaren bid to overturn Lando Norris' Abu Dhabi Grand Prix penalty - BBC",
+      "text": "Norris beats Verstappen and Antonelli to victory in Hungary - Formula 1",
       "likes": "N/A",
       "retweets": "N/A",
-      "time": "Sat, 12 Dec 2026 11:27:56 GMT"
+      "time": "Sun, 26 Jul 2026 07:00:00 GMT"
     },
     {
-      "author": "Motorsport.com",
+      "author": "McLaren.com",
       "handle": "NewsRadar",
       "type": "Media Outlet",
       "weight": 0.8,
-      "text": "Haas\u2019s 2027 upside-down rear wing prototype worked so well it made an early race debut - Motorsport.com",
+      "text": "2026 HUNGARIAN GRAND PRIX \u2013 RACE REPORT - McLaren.com",
       "likes": "N/A",
       "retweets": "N/A",
-      "time": "Sat, 12 Dec 2026 17:01:31 GMT"
+      "time": "Sun, 26 Jul 2026 07:00:00 GMT"
+    },
+    {
+      "author": "AutoRacing1.com",
+      "handle": "NewsRadar",
+      "type": "Media Outlet",
+      "weight": 0.8,
+      "text": "Formula 1 Rumor: Stella to replace Vasseur and Lambiase to replace Stella - AutoRacing1.com",
+      "likes": "N/A",
+      "retweets": "N/A",
+      "time": "Mon, 14 Dec 2026 18:06:28 GMT"
     },
     {
       "author": "Formula 1",
       "handle": "NewsRadar",
       "type": "Media Outlet",
       "weight": 0.8,
-      "text": "What makes the Abu Dhabi Grand Prix special \u2013 and why you should see it - Formula 1",
+      "text": "What is the weather forecast for the Hungarian Grand Prix? - Formula 1",
       "likes": "N/A",
       "retweets": "N/A",
-      "time": "Thu, 10 Dec 2026 20:39:10 GMT"
+      "time": "Wed, 22 Jul 2026 07:00:00 GMT"
     },
     {
-      "author": "Autoweek",
+      "author": "Formula 1",
       "handle": "NewsRadar",
       "type": "Media Outlet",
       "weight": 0.8,
-      "text": "F1 Ferrari Boss Vasseur Quits After Another Championship Miss - Autoweek",
+      "text": "CIRCUIT GUIDE: Everything you need to know about the Hungaroring - Formula 1",
       "likes": "N/A",
       "retweets": "N/A",
-      "time": "Mon, 14 Dec 2026 10:42:00 GMT"
-    },
-    {
-      "author": "Motorsport.com",
-      "handle": "NewsRadar",
-      "type": "Media Outlet",
-      "weight": 0.8,
-      "text": "Kimi Antonelli\u2019s record-breaking F1 season in numbers - Motorsport.com",
-      "likes": "N/A",
-      "retweets": "N/A",
-      "time": "Mon, 14 Dec 2026 08:11:16 GMT"
+      "time": "Thu, 23 Jul 2026 07:00:00 GMT"
     }
   ]
 }
