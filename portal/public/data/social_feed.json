@@ -1,11 +1,11 @@
 {
   "version": "2026.3",
-  "overallSentiment": "POSITIVE",
-  "sentimentScore": 62,
+  "overallSentiment": "NEUTRAL",
+  "sentimentScore": 47,
   "monitoredAccountsCount": 11,
   "youtubeSourcesCount": 5,
   "trendingHashtags": [
-    "#HungarianGrandPrix",
+    "#AbuDhabiGrandPrix",
     "#F1",
     "#F12026",
     "#Formula1",
@@ -70,7 +70,7 @@
       "code": "NOR",
       "handle": "LandoNorris",
       "team": "McLaren",
-      "score": 72,
+      "score": 57,
       "sentiment": "Mixed",
       "buzz": "Monitored engagement around @LandoNorris"
     },
@@ -79,7 +79,7 @@
       "code": "PIA",
       "handle": "OscarPiastri",
       "team": "McLaren",
-      "score": 68,
+      "score": 53,
       "sentiment": "Mixed",
       "buzz": "Monitored engagement around @OscarPiastri"
     },
@@ -88,7 +88,7 @@
       "code": "LEC",
       "handle": "Charles_Leclerc",
       "team": "Ferrari",
-      "score": 64,
+      "score": 49,
       "sentiment": "Mixed",
       "buzz": "Monitored engagement around @Charles_Leclerc"
     },
@@ -97,7 +97,7 @@
       "code": "HAM",
       "handle": "LewisHamilton",
       "team": "Ferrari",
-      "score": 60,
+      "score": 45,
       "sentiment": "Mixed",
       "buzz": "Monitored engagement around @LewisHamilton"
     },
@@ -106,7 +106,7 @@
       "code": "VER",
       "handle": "Max33Verstappen",
       "team": "Red Bull",
-      "score": 56,
+      "score": 41,
       "sentiment": "Mixed",
       "buzz": "Monitored engagement around @Max33Verstappen"
     },
@@ -115,113 +115,113 @@
       "code": "LAW",
       "handle": "LiamLawson30",
       "team": "Red Bull",
-      "score": 52,
+      "score": 37,
       "sentiment": "Mixed",
       "buzz": "Monitored engagement around @LiamLawson30"
     }
   ],
   "breakingNewsTweets": [
     {
-      "author": "Formula 1",
+      "author": "Yahoo Sports",
       "handle": "NewsRadar",
       "type": "Media Outlet",
       "weight": 0.8,
-      "text": "Norris beats Verstappen and Antonelli to victory in Hungary - Formula 1",
+      "text": "F1 Business Weekly: Abu Dhabi's Record Attendance, Audi Signs With Dragos, and More - Yahoo Sports",
       "likes": "N/A",
       "retweets": "N/A",
-      "time": "Sun, 26 Jul 2026 07:00:00 GMT"
+      "time": "Wed, 16 Dec 2026 02:16:00 GMT"
     },
     {
-      "author": "McLaren.com",
+      "author": "Motorsport.com",
       "handle": "NewsRadar",
       "type": "Media Outlet",
       "weight": 0.8,
-      "text": "2026 HUNGARIAN GRAND PRIX \u2013 RACE REPORT - McLaren.com",
+      "text": "Isack Hadjar dismisses breakthrough season pride after painful F1 Abu Dhabi GP - Motorsport.com",
       "likes": "N/A",
       "retweets": "N/A",
-      "time": "Sun, 26 Jul 2026 07:00:00 GMT"
+      "time": "Tue, 15 Dec 2026 12:00:04 GMT"
+    },
+    {
+      "author": "Autoweek",
+      "handle": "NewsRadar",
+      "type": "Media Outlet",
+      "weight": 0.8,
+      "text": "50 Ferraris, an F1 Race, and Three Days in Abu Dhabi - Autoweek",
+      "likes": "N/A",
+      "retweets": "N/A",
+      "time": "Wed, 16 Dec 2026 00:06:00 GMT"
+    },
+    {
+      "author": "RacingNews365",
+      "handle": "NewsRadar",
+      "type": "Media Outlet",
+      "weight": 0.8,
+      "text": "Max Verstappen emotional display justified: 'A weird way to end the year' - RacingNews365",
+      "likes": "N/A",
+      "retweets": "N/A",
+      "time": "Tue, 15 Dec 2026 06:25:00 GMT"
     },
     {
       "author": "Yahoo Sports",
       "handle": "NewsRadar",
       "type": "Media Outlet",
       "weight": 0.8,
-      "text": "Starting Grid For The 2026 F1 Hungarian Grand Prix - Yahoo Sports",
+      "text": "The Technical Failures That Cost Audi 7th Place in the Constructors' - Yahoo Sports",
       "likes": "N/A",
       "retweets": "N/A",
-      "time": "Sat, 25 Jul 2026 07:00:00 GMT"
-    },
-    {
-      "author": "Formula 1",
-      "handle": "NewsRadar",
-      "type": "Media Outlet",
-      "weight": 0.8,
-      "text": "What is the weather forecast for the Hungarian Grand Prix? - Formula 1",
-      "likes": "N/A",
-      "retweets": "N/A",
-      "time": "Wed, 22 Jul 2026 07:00:00 GMT"
-    },
-    {
-      "author": "Formula 1",
-      "handle": "NewsRadar",
-      "type": "Media Outlet",
-      "weight": 0.8,
-      "text": "Leclerc leads Verstappen in Hungary FP1 before Ferrari issue - Formula 1",
-      "likes": "N/A",
-      "retweets": "N/A",
-      "time": "Fri, 24 Jul 2026 07:00:00 GMT"
+      "time": "Tue, 15 Dec 2026 23:01:04 GMT"
     }
   ],
   "xTracksideFeed": [
     {
-      "author": "Formula 1",
+      "author": "Yahoo Sports",
       "handle": "NewsRadar",
       "type": "Media Outlet",
       "weight": 0.8,
-      "text": "Norris beats Verstappen and Antonelli to victory in Hungary - Formula 1",
+      "text": "F1 Business Weekly: Abu Dhabi's Record Attendance, Audi Signs With Dragos, and More - Yahoo Sports",
       "likes": "N/A",
       "retweets": "N/A",
-      "time": "Sun, 26 Jul 2026 07:00:00 GMT"
+      "time": "Wed, 16 Dec 2026 02:16:00 GMT"
     },
     {
-      "author": "McLaren.com",
+      "author": "Motorsport.com",
       "handle": "NewsRadar",
       "type": "Media Outlet",
       "weight": 0.8,
-      "text": "2026 HUNGARIAN GRAND PRIX \u2013 RACE REPORT - McLaren.com",
+      "text": "Isack Hadjar dismisses breakthrough season pride after painful F1 Abu Dhabi GP - Motorsport.com",
       "likes": "N/A",
       "retweets": "N/A",
-      "time": "Sun, 26 Jul 2026 07:00:00 GMT"
+      "time": "Tue, 15 Dec 2026 12:00:04 GMT"
+    },
+    {
+      "author": "Autoweek",
+      "handle": "NewsRadar",
+      "type": "Media Outlet",
+      "weight": 0.8,
+      "text": "50 Ferraris, an F1 Race, and Three Days in Abu Dhabi - Autoweek",
+      "likes": "N/A",
+      "retweets": "N/A",
+      "time": "Wed, 16 Dec 2026 00:06:00 GMT"
+    },
+    {
+      "author": "RacingNews365",
+      "handle": "NewsRadar",
+      "type": "Media Outlet",
+      "weight": 0.8,
+      "text": "Max Verstappen emotional display justified: 'A weird way to end the year' - RacingNews365",
+      "likes": "N/A",
+      "retweets": "N/A",
+      "time": "Tue, 15 Dec 2026 06:25:00 GMT"
     },
     {
       "author": "Yahoo Sports",
       "handle": "NewsRadar",
       "type": "Media Outlet",
       "weight": 0.8,
-      "text": "Starting Grid For The 2026 F1 Hungarian Grand Prix - Yahoo Sports",
+      "text": "The Technical Failures That Cost Audi 7th Place in the Constructors' - Yahoo Sports",
       "likes": "N/A",
       "retweets": "N/A",
-      "time": "Sat, 25 Jul 2026 07:00:00 GMT"
-    },
-    {
-      "author": "Formula 1",
-      "handle": "NewsRadar",
-      "type": "Media Outlet",
-      "weight": 0.8,
-      "text": "What is the weather forecast for the Hungarian Grand Prix? - Formula 1",
-      "likes": "N/A",
-      "retweets": "N/A",
-      "time": "Wed, 22 Jul 2026 07:00:00 GMT"
-    },
-    {
-      "author": "Formula 1",
-      "handle": "NewsRadar",
-      "type": "Media Outlet",
-      "weight": 0.8,
-      "text": "Leclerc leads Verstappen in Hungary FP1 before Ferrari issue - Formula 1",
-      "likes": "N/A",
-      "retweets": "N/A",
-      "time": "Fri, 24 Jul 2026 07:00:00 GMT"
+      "time": "Tue, 15 Dec 2026 23:01:04 GMT"
     }
   ]
 }
