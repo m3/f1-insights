@@ -1,11 +1,11 @@
 {
   "version": "2026.3",
   "overallSentiment": "NEUTRAL",
-  "sentimentScore": 50,
+  "sentimentScore": 59,
   "monitoredAccountsCount": 11,
   "youtubeSourcesCount": 5,
   "trendingHashtags": [
-    "#AbuDhabiGrandPrix",
+    "#HungarianGrandPrix",
     "#F1",
     "#F12026",
     "#Formula1",
@@ -70,7 +70,7 @@
       "code": "NOR",
       "handle": "LandoNorris",
       "team": "McLaren",
-      "score": 60,
+      "score": 69,
       "sentiment": "Mixed",
       "buzz": "Monitored engagement around @LandoNorris"
     },
@@ -79,7 +79,7 @@
       "code": "PIA",
       "handle": "OscarPiastri",
       "team": "McLaren",
-      "score": 56,
+      "score": 65,
       "sentiment": "Mixed",
       "buzz": "Monitored engagement around @OscarPiastri"
     },
@@ -88,7 +88,7 @@
       "code": "LEC",
       "handle": "Charles_Leclerc",
       "team": "Ferrari",
-      "score": 52,
+      "score": 61,
       "sentiment": "Mixed",
       "buzz": "Monitored engagement around @Charles_Leclerc"
     },
@@ -97,7 +97,7 @@
       "code": "HAM",
       "handle": "LewisHamilton",
       "team": "Ferrari",
-      "score": 48,
+      "score": 57,
       "sentiment": "Mixed",
       "buzz": "Monitored engagement around @LewisHamilton"
     },
@@ -106,7 +106,7 @@
       "code": "VER",
       "handle": "Max33Verstappen",
       "team": "Red Bull",
-      "score": 44,
+      "score": 53,
       "sentiment": "Mixed",
       "buzz": "Monitored engagement around @Max33Verstappen"
     },
@@ -115,113 +115,113 @@
       "code": "LAW",
       "handle": "LiamLawson30",
       "team": "Red Bull",
-      "score": 40,
+      "score": 49,
       "sentiment": "Mixed",
       "buzz": "Monitored engagement around @LiamLawson30"
     }
   ],
   "breakingNewsTweets": [
     {
-      "author": "Motorsport.com",
+      "author": "Formula 1",
       "handle": "NewsRadar",
       "type": "Media Outlet",
       "weight": 0.8,
-      "text": "Gianpiero Lambiase had \"given up all hope\" before Max Verstappen's Abu Dhabi 2021 title - Motorsport.com",
+      "text": "Norris beats Verstappen and Antonelli to victory in Hungary - Formula 1",
       "likes": "N/A",
       "retweets": "N/A",
-      "time": "Thu, 17 Dec 2026 12:33:22 GMT"
+      "time": "Sun, 26 Jul 2026 07:00:00 GMT"
     },
     {
-      "author": "Oracle Red Bull Racing",
+      "author": "McLaren.com",
       "handle": "NewsRadar",
       "type": "Media Outlet",
       "weight": 0.8,
-      "text": "Max and GP Reflect on Their 10 Years Together! | Talking Bull - Oracle Red Bull Racing",
+      "text": "2026 HUNGARIAN GRAND PRIX \u2013 RACE REPORT - McLaren.com",
       "likes": "N/A",
       "retweets": "N/A",
-      "time": "Tue, 15 Dec 2026 15:01:33 GMT"
+      "time": "Sun, 26 Jul 2026 07:00:00 GMT"
     },
     {
-      "author": "RacingNews365",
+      "author": "Crash.net",
       "handle": "NewsRadar",
       "type": "Media Outlet",
       "weight": 0.8,
-      "text": "Max Verstappen moved to tears by emotional farewell video - RacingNews365",
+      "text": "Max Verstappen\u2019s outgoing race engineer reveals his biggest radio regret - Crash.net",
       "likes": "N/A",
       "retweets": "N/A",
-      "time": "Thu, 17 Dec 2026 11:00:00 GMT"
+      "time": "Wed, 16 Dec 2026 10:30:00 GMT"
     },
     {
-      "author": "GPblog",
+      "author": "Grande Pr\u00eamio",
       "handle": "NewsRadar",
       "type": "Media Outlet",
       "weight": 0.8,
-      "text": "British TV star joins Elon Musk in criticizing Lewis Hamilton - GPblog",
+      "text": "Lambiase admits he crossed the line with Verstappen in the one radio exchange he still regrets - Grande Pr\u00eamio",
       "likes": "N/A",
       "retweets": "N/A",
-      "time": "Thu, 17 Dec 2026 06:00:00 GMT"
+      "time": "Thu, 17 Dec 2026 00:00:41 GMT"
     },
     {
-      "author": "Autosport",
+      "author": "Formula 1",
       "handle": "NewsRadar",
       "type": "Media Outlet",
       "weight": 0.8,
-      "text": "Norris reflects on his F1 title: \"I know that could have been my only opportunity\" - Autosport",
+      "text": "What is the weather forecast for the Hungarian Grand Prix? - Formula 1",
       "likes": "N/A",
       "retweets": "N/A",
-      "time": "Tue, 15 Dec 2026 15:00:24 GMT"
+      "time": "Wed, 22 Jul 2026 07:00:00 GMT"
     }
   ],
   "xTracksideFeed": [
     {
-      "author": "Motorsport.com",
+      "author": "Formula 1",
       "handle": "NewsRadar",
       "type": "Media Outlet",
       "weight": 0.8,
-      "text": "Gianpiero Lambiase had \"given up all hope\" before Max Verstappen's Abu Dhabi 2021 title - Motorsport.com",
+      "text": "Norris beats Verstappen and Antonelli to victory in Hungary - Formula 1",
       "likes": "N/A",
       "retweets": "N/A",
-      "time": "Thu, 17 Dec 2026 12:33:22 GMT"
+      "time": "Sun, 26 Jul 2026 07:00:00 GMT"
     },
     {
-      "author": "Oracle Red Bull Racing",
+      "author": "McLaren.com",
       "handle": "NewsRadar",
       "type": "Media Outlet",
       "weight": 0.8,
-      "text": "Max and GP Reflect on Their 10 Years Together! | Talking Bull - Oracle Red Bull Racing",
+      "text": "2026 HUNGARIAN GRAND PRIX \u2013 RACE REPORT - McLaren.com",
       "likes": "N/A",
       "retweets": "N/A",
-      "time": "Tue, 15 Dec 2026 15:01:33 GMT"
+      "time": "Sun, 26 Jul 2026 07:00:00 GMT"
     },
     {
-      "author": "RacingNews365",
+      "author": "Crash.net",
       "handle": "NewsRadar",
       "type": "Media Outlet",
       "weight": 0.8,
-      "text": "Max Verstappen moved to tears by emotional farewell video - RacingNews365",
+      "text": "Max Verstappen\u2019s outgoing race engineer reveals his biggest radio regret - Crash.net",
       "likes": "N/A",
       "retweets": "N/A",
-      "time": "Thu, 17 Dec 2026 11:00:00 GMT"
+      "time": "Wed, 16 Dec 2026 10:30:00 GMT"
     },
     {
-      "author": "GPblog",
+      "author": "Grande Pr\u00eamio",
       "handle": "NewsRadar",
       "type": "Media Outlet",
       "weight": 0.8,
-      "text": "British TV star joins Elon Musk in criticizing Lewis Hamilton - GPblog",
+      "text": "Lambiase admits he crossed the line with Verstappen in the one radio exchange he still regrets - Grande Pr\u00eamio",
       "likes": "N/A",
       "retweets": "N/A",
-      "time": "Thu, 17 Dec 2026 06:00:00 GMT"
+      "time": "Thu, 17 Dec 2026 00:00:41 GMT"
     },
     {
-      "author": "Autosport",
+      "author": "Formula 1",
       "handle": "NewsRadar",
       "type": "Media Outlet",
       "weight": 0.8,
-      "text": "Norris reflects on his F1 title: \"I know that could have been my only opportunity\" - Autosport",
+      "text": "What is the weather forecast for the Hungarian Grand Prix? - Formula 1",
       "likes": "N/A",
       "retweets": "N/A",
-      "time": "Tue, 15 Dec 2026 15:00:24 GMT"
+      "time": "Wed, 22 Jul 2026 07:00:00 GMT"
     }
   ]
 }
