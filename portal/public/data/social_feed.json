@@ -1,11 +1,11 @@
 {
   "version": "2026.3",
-  "overallSentiment": "NEUTRAL",
-  "sentimentScore": 47,
+  "overallSentiment": "POSITIVE",
+  "sentimentScore": 75,
   "monitoredAccountsCount": 11,
   "youtubeSourcesCount": 5,
   "trendingHashtags": [
-    "#AbuDhabiGrandPrix",
+    "#HungarianGrandPrix",
     "#F1",
     "#F12026",
     "#Formula1",
@@ -70,8 +70,8 @@
       "code": "NOR",
       "handle": "LandoNorris",
       "team": "McLaren",
-      "score": 57,
-      "sentiment": "Mixed",
+      "score": 85,
+      "sentiment": "Positive",
       "buzz": "Monitored engagement around @LandoNorris"
     },
     {
@@ -79,8 +79,8 @@
       "code": "PIA",
       "handle": "OscarPiastri",
       "team": "McLaren",
-      "score": 53,
-      "sentiment": "Mixed",
+      "score": 81,
+      "sentiment": "Positive",
       "buzz": "Monitored engagement around @OscarPiastri"
     },
     {
@@ -88,7 +88,7 @@
       "code": "LEC",
       "handle": "Charles_Leclerc",
       "team": "Ferrari",
-      "score": 49,
+      "score": 77,
       "sentiment": "Mixed",
       "buzz": "Monitored engagement around @Charles_Leclerc"
     },
@@ -97,7 +97,7 @@
       "code": "HAM",
       "handle": "LewisHamilton",
       "team": "Ferrari",
-      "score": 45,
+      "score": 73,
       "sentiment": "Mixed",
       "buzz": "Monitored engagement around @LewisHamilton"
     },
@@ -106,7 +106,7 @@
       "code": "VER",
       "handle": "Max33Verstappen",
       "team": "Red Bull",
-      "score": 41,
+      "score": 69,
       "sentiment": "Mixed",
       "buzz": "Monitored engagement around @Max33Verstappen"
     },
@@ -115,113 +115,11 @@
       "code": "LAW",
       "handle": "LiamLawson30",
       "team": "Red Bull",
-      "score": 37,
+      "score": 65,
       "sentiment": "Mixed",
       "buzz": "Monitored engagement around @LiamLawson30"
     }
   ],
-  "breakingNewsTweets": [
-    {
-      "author": "Motorsport.com",
-      "handle": "NewsRadar",
-      "type": "Media Outlet",
-      "weight": 0.8,
-      "text": "Max Verstappen: \"Only one thing counts\" after 2026 F1 title defeat - Motorsport.com",
-      "likes": "N/A",
-      "retweets": "N/A",
-      "time": "Fri, 18 Dec 2026 19:00:04 GMT"
-    },
-    {
-      "author": "Reuters",
-      "handle": "NewsRadar",
-      "type": "Media Outlet",
-      "weight": 0.8,
-      "text": "Ferrari's head of track engineering follows Vasseur out of F1 team - Reuters",
-      "likes": "N/A",
-      "retweets": "N/A",
-      "time": "Fri, 18 Dec 2026 09:34:28 GMT"
-    },
-    {
-      "author": "RacingNews365",
-      "handle": "NewsRadar",
-      "type": "Media Outlet",
-      "weight": 0.8,
-      "text": "Max Verstappen moved to tears by emotional farewell video - RacingNews365",
-      "likes": "N/A",
-      "retweets": "N/A",
-      "time": "Thu, 17 Dec 2026 11:00:00 GMT"
-    },
-    {
-      "author": "GPblog",
-      "handle": "NewsRadar",
-      "type": "Media Outlet",
-      "weight": 0.8,
-      "text": "Verstappen reveals the tiny detail behind his 2021 title-winning move - GPblog",
-      "likes": "N/A",
-      "retweets": "N/A",
-      "time": "Sat, 19 Dec 2026 00:05:21 GMT"
-    },
-    {
-      "author": "F1 Oversteer",
-      "handle": "NewsRadar",
-      "type": "Media Outlet",
-      "weight": 0.8,
-      "text": "Toto Wolff claims Fred Vasseur was \u2018right\u2019 to quit Ferrari over \u2018hard to watch\u2019 situation - F1 Oversteer",
-      "likes": "N/A",
-      "retweets": "N/A",
-      "time": "Fri, 18 Dec 2026 09:00:00 GMT"
-    }
-  ],
-  "xTracksideFeed": [
-    {
-      "author": "Motorsport.com",
-      "handle": "NewsRadar",
-      "type": "Media Outlet",
-      "weight": 0.8,
-      "text": "Max Verstappen: \"Only one thing counts\" after 2026 F1 title defeat - Motorsport.com",
-      "likes": "N/A",
-      "retweets": "N/A",
-      "time": "Fri, 18 Dec 2026 19:00:04 GMT"
-    },
-    {
-      "author": "Reuters",
-      "handle": "NewsRadar",
-      "type": "Media Outlet",
-      "weight": 0.8,
-      "text": "Ferrari's head of track engineering follows Vasseur out of F1 team - Reuters",
-      "likes": "N/A",
-      "retweets": "N/A",
-      "time": "Fri, 18 Dec 2026 09:34:28 GMT"
-    },
-    {
-      "author": "RacingNews365",
-      "handle": "NewsRadar",
-      "type": "Media Outlet",
-      "weight": 0.8,
-      "text": "Max Verstappen moved to tears by emotional farewell video - RacingNews365",
-      "likes": "N/A",
-      "retweets": "N/A",
-      "time": "Thu, 17 Dec 2026 11:00:00 GMT"
-    },
-    {
-      "author": "GPblog",
-      "handle": "NewsRadar",
-      "type": "Media Outlet",
-      "weight": 0.8,
-      "text": "Verstappen reveals the tiny detail behind his 2021 title-winning move - GPblog",
-      "likes": "N/A",
-      "retweets": "N/A",
-      "time": "Sat, 19 Dec 2026 00:05:21 GMT"
-    },
-    {
-      "author": "F1 Oversteer",
-      "handle": "NewsRadar",
-      "type": "Media Outlet",
-      "weight": 0.8,
-      "text": "Toto Wolff claims Fred Vasseur was \u2018right\u2019 to quit Ferrari over \u2018hard to watch\u2019 situation - F1 Oversteer",
-      "likes": "N/A",
-      "retweets": "N/A",
-      "time": "Fri, 18 Dec 2026 09:00:00 GMT"
-    }
-  ]
+  "breakingNewsTweets": [],
+  "xTracksideFeed": []
 }
