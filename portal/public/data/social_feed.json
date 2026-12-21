@@ -1,11 +1,11 @@
 {
   "version": "2026.3",
   "overallSentiment": "NEUTRAL",
-  "sentimentScore": 59,
+  "sentimentScore": 57,
   "monitoredAccountsCount": 11,
   "youtubeSourcesCount": 5,
   "trendingHashtags": [
-    "#HungarianGrandPrix",
+    "#AbuDhabiGrandPrix",
     "#F1",
     "#F12026",
     "#Formula1",
@@ -70,7 +70,7 @@
       "code": "NOR",
       "handle": "LandoNorris",
       "team": "McLaren",
-      "score": 69,
+      "score": 67,
       "sentiment": "Mixed",
       "buzz": "Monitored engagement around @LandoNorris"
     },
@@ -79,7 +79,7 @@
       "code": "PIA",
       "handle": "OscarPiastri",
       "team": "McLaren",
-      "score": 65,
+      "score": 63,
       "sentiment": "Mixed",
       "buzz": "Monitored engagement around @OscarPiastri"
     },
@@ -88,7 +88,7 @@
       "code": "LEC",
       "handle": "Charles_Leclerc",
       "team": "Ferrari",
-      "score": 61,
+      "score": 59,
       "sentiment": "Mixed",
       "buzz": "Monitored engagement around @Charles_Leclerc"
     },
@@ -97,7 +97,7 @@
       "code": "HAM",
       "handle": "LewisHamilton",
       "team": "Ferrari",
-      "score": 57,
+      "score": 55,
       "sentiment": "Mixed",
       "buzz": "Monitored engagement around @LewisHamilton"
     },
@@ -106,7 +106,7 @@
       "code": "VER",
       "handle": "Max33Verstappen",
       "team": "Red Bull",
-      "score": 53,
+      "score": 51,
       "sentiment": "Mixed",
       "buzz": "Monitored engagement around @Max33Verstappen"
     },
@@ -115,113 +115,113 @@
       "code": "LAW",
       "handle": "LiamLawson30",
       "team": "Red Bull",
-      "score": 49,
+      "score": 47,
       "sentiment": "Mixed",
       "buzz": "Monitored engagement around @LiamLawson30"
     }
   ],
   "breakingNewsTweets": [
     {
-      "author": "Formula 1",
+      "author": "GPFans",
       "handle": "NewsRadar",
       "type": "Media Outlet",
       "weight": 0.8,
-      "text": "Why the Hungarian Grand Prix is special - Formula 1",
+      "text": "Angela Cullen's F1 cooldown room confrontation with Max Verstappen - GPFans",
       "likes": "N/A",
       "retweets": "N/A",
-      "time": "Sun, 20 Dec 2026 18:51:29 GMT"
+      "time": "Sat, 19 Dec 2026 11:27:00 GMT"
     },
     {
-      "author": "Formula 1",
+      "author": "ESPN",
       "handle": "NewsRadar",
       "type": "Media Outlet",
       "weight": 0.8,
-      "text": "What time is the 2026 Hungarian GP and how can I watch it? - Formula 1",
+      "text": "Abu Dhabi Grand Prix results: Max Verstappen claims lead from Oscar Piastri to win - as it happened - ESPN",
       "likes": "N/A",
       "retweets": "N/A",
-      "time": "Fri, 18 Dec 2026 23:47:59 GMT"
+      "time": "Sun, 06 Dec 2026 08:00:00 GMT"
     },
     {
-      "author": "Formula 1",
+      "author": "Motorsport.com",
       "handle": "NewsRadar",
       "type": "Media Outlet",
       "weight": 0.8,
-      "text": "Norris beats Verstappen and Antonelli to victory in Hungary - Formula 1",
+      "text": "Max Verstappen: \"Only one thing counts\" after 2026 F1 title defeat - Motorsport.com",
       "likes": "N/A",
       "retweets": "N/A",
-      "time": "Sun, 26 Jul 2026 07:00:00 GMT"
+      "time": "Fri, 18 Dec 2026 19:00:04 GMT"
     },
     {
-      "author": "Formula 1",
+      "author": "GPblog",
       "handle": "NewsRadar",
       "type": "Media Outlet",
       "weight": 0.8,
-      "text": "Facts, stats and trivia ahead of the 2026 Hungarian GP - Formula 1",
+      "text": "Verstappen reveals the tiny detail behind his 2021 title-winning move - GPblog",
       "likes": "N/A",
       "retweets": "N/A",
-      "time": "Thu, 23 Jul 2026 07:00:00 GMT"
+      "time": "Sat, 19 Dec 2026 00:05:21 GMT"
     },
     {
-      "author": "Formula 1",
+      "author": "PlanetF1",
       "handle": "NewsRadar",
       "type": "Media Outlet",
       "weight": 0.8,
-      "text": "What is the weather forecast for the Hungarian Grand Prix? - Formula 1",
+      "text": "Nico Rosberg forced into bizarre diet ahead of 2016 title win - PlanetF1",
       "likes": "N/A",
       "retweets": "N/A",
-      "time": "Wed, 22 Jul 2026 07:00:00 GMT"
+      "time": "Sat, 19 Dec 2026 08:04:19 GMT"
     }
   ],
   "xTracksideFeed": [
     {
-      "author": "Formula 1",
+      "author": "GPFans",
       "handle": "NewsRadar",
       "type": "Media Outlet",
       "weight": 0.8,
-      "text": "Why the Hungarian Grand Prix is special - Formula 1",
+      "text": "Angela Cullen's F1 cooldown room confrontation with Max Verstappen - GPFans",
       "likes": "N/A",
       "retweets": "N/A",
-      "time": "Sun, 20 Dec 2026 18:51:29 GMT"
+      "time": "Sat, 19 Dec 2026 11:27:00 GMT"
     },
     {
-      "author": "Formula 1",
+      "author": "ESPN",
       "handle": "NewsRadar",
       "type": "Media Outlet",
       "weight": 0.8,
-      "text": "What time is the 2026 Hungarian GP and how can I watch it? - Formula 1",
+      "text": "Abu Dhabi Grand Prix results: Max Verstappen claims lead from Oscar Piastri to win - as it happened - ESPN",
       "likes": "N/A",
       "retweets": "N/A",
-      "time": "Fri, 18 Dec 2026 23:47:59 GMT"
+      "time": "Sun, 06 Dec 2026 08:00:00 GMT"
     },
     {
-      "author": "Formula 1",
+      "author": "Motorsport.com",
       "handle": "NewsRadar",
       "type": "Media Outlet",
       "weight": 0.8,
-      "text": "Norris beats Verstappen and Antonelli to victory in Hungary - Formula 1",
+      "text": "Max Verstappen: \"Only one thing counts\" after 2026 F1 title defeat - Motorsport.com",
       "likes": "N/A",
       "retweets": "N/A",
-      "time": "Sun, 26 Jul 2026 07:00:00 GMT"
+      "time": "Fri, 18 Dec 2026 19:00:04 GMT"
     },
     {
-      "author": "Formula 1",
+      "author": "GPblog",
       "handle": "NewsRadar",
       "type": "Media Outlet",
       "weight": 0.8,
-      "text": "Facts, stats and trivia ahead of the 2026 Hungarian GP - Formula 1",
+      "text": "Verstappen reveals the tiny detail behind his 2021 title-winning move - GPblog",
       "likes": "N/A",
       "retweets": "N/A",
-      "time": "Thu, 23 Jul 2026 07:00:00 GMT"
+      "time": "Sat, 19 Dec 2026 00:05:21 GMT"
     },
     {
-      "author": "Formula 1",
+      "author": "PlanetF1",
       "handle": "NewsRadar",
       "type": "Media Outlet",
       "weight": 0.8,
-      "text": "What is the weather forecast for the Hungarian Grand Prix? - Formula 1",
+      "text": "Nico Rosberg forced into bizarre diet ahead of 2016 title win - PlanetF1",
       "likes": "N/A",
       "retweets": "N/A",
-      "time": "Wed, 22 Jul 2026 07:00:00 GMT"
+      "time": "Sat, 19 Dec 2026 08:04:19 GMT"
     }
   ]
 }
