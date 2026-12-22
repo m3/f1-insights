@@ -1,11 +1,11 @@
 {
   "version": "2026.3",
-  "overallSentiment": "POSITIVE",
-  "sentimentScore": 65,
+  "overallSentiment": "NEUTRAL",
+  "sentimentScore": 57,
   "monitoredAccountsCount": 11,
   "youtubeSourcesCount": 5,
   "trendingHashtags": [
-    "#HungarianGrandPrix",
+    "#AbuDhabiGrandPrix",
     "#F1",
     "#F12026",
     "#Formula1",
@@ -70,7 +70,7 @@
       "code": "NOR",
       "handle": "LandoNorris",
       "team": "McLaren",
-      "score": 75,
+      "score": 67,
       "sentiment": "Mixed",
       "buzz": "Monitored engagement around @LandoNorris"
     },
@@ -79,7 +79,7 @@
       "code": "PIA",
       "handle": "OscarPiastri",
       "team": "McLaren",
-      "score": 71,
+      "score": 63,
       "sentiment": "Mixed",
       "buzz": "Monitored engagement around @OscarPiastri"
     },
@@ -88,7 +88,7 @@
       "code": "LEC",
       "handle": "Charles_Leclerc",
       "team": "Ferrari",
-      "score": 67,
+      "score": 59,
       "sentiment": "Mixed",
       "buzz": "Monitored engagement around @Charles_Leclerc"
     },
@@ -97,7 +97,7 @@
       "code": "HAM",
       "handle": "LewisHamilton",
       "team": "Ferrari",
-      "score": 63,
+      "score": 55,
       "sentiment": "Mixed",
       "buzz": "Monitored engagement around @LewisHamilton"
     },
@@ -106,7 +106,7 @@
       "code": "VER",
       "handle": "Max33Verstappen",
       "team": "Red Bull",
-      "score": 59,
+      "score": 51,
       "sentiment": "Mixed",
       "buzz": "Monitored engagement around @Max33Verstappen"
     },
@@ -115,113 +115,113 @@
       "code": "LAW",
       "handle": "LiamLawson30",
       "team": "Red Bull",
-      "score": 55,
+      "score": 47,
       "sentiment": "Mixed",
       "buzz": "Monitored engagement around @LiamLawson30"
     }
   ],
   "breakingNewsTweets": [
     {
-      "author": "Formula 1",
+      "author": "GPFans",
       "handle": "NewsRadar",
       "type": "Media Outlet",
       "weight": 0.8,
-      "text": "Why the Hungarian Grand Prix is special - Formula 1",
+      "text": "Lewis Hamilton slammed by Clarkson as Ferrari face major rejection - F1 News Today - GPFans",
       "likes": "N/A",
       "retweets": "N/A",
-      "time": "Mon, 21 Dec 2026 09:06:58 GMT"
+      "time": "Mon, 21 Dec 2026 15:37:17 GMT"
     },
     {
-      "author": "Oracle Red Bull Racing",
+      "author": "Yahoo Sports",
       "handle": "NewsRadar",
       "type": "Media Outlet",
       "weight": 0.8,
-      "text": "How Did Max Win From P10 in Hungary?! | Fasterclass - Oracle Red Bull Racing",
+      "text": "F1 2027: Schedule of All Races for Next Year - Yahoo Sports",
       "likes": "N/A",
       "retweets": "N/A",
-      "time": "Mon, 21 Dec 2026 09:00:00 GMT"
+      "time": "Tue, 22 Dec 2026 00:08:00 GMT"
     },
     {
-      "author": "https://www.autohebdof1.com/",
+      "author": "Crash.net",
       "handle": "NewsRadar",
       "type": "Media Outlet",
       "weight": 0.8,
-      "text": "Hannah Schmitz details Max Verstappen's spectacular comeback at the 2022 Hungarian GP - https://www.autohebdof1.com/",
+      "text": "Max Verstappen\u2019s former race engineer had \u2018given up all hope\u2019 at 2021 Abu Dhabi GP - Crash.net",
       "likes": "N/A",
       "retweets": "N/A",
-      "time": "Mon, 21 Dec 2026 11:08:03 GMT"
-    },
-    {
-      "author": "Formula 1",
-      "handle": "NewsRadar",
-      "type": "Media Outlet",
-      "weight": 0.8,
-      "text": "What time is the 2026 Hungarian GP and how can I watch it? - Formula 1",
-      "likes": "N/A",
-      "retweets": "N/A",
-      "time": "Fri, 18 Dec 2026 23:47:59 GMT"
+      "time": "Mon, 21 Dec 2026 09:30:00 GMT"
     },
     {
       "author": "Formula 1",
       "handle": "NewsRadar",
       "type": "Media Outlet",
       "weight": 0.8,
-      "text": "Norris beats Verstappen and Antonelli to victory in Hungary - Formula 1",
+      "text": "Formula 1 celebrates record-breaking 2026 season - Formula 1",
       "likes": "N/A",
       "retweets": "N/A",
-      "time": "Sun, 26 Jul 2026 07:00:00 GMT"
+      "time": "Mon, 21 Dec 2026 10:08:00 GMT"
+    },
+    {
+      "author": "ESPN",
+      "handle": "NewsRadar",
+      "type": "Media Outlet",
+      "weight": 0.8,
+      "text": "Abu Dhabi Grand Prix results: Max Verstappen claims lead from Oscar Piastri to win - as it happened - ESPN",
+      "likes": "N/A",
+      "retweets": "N/A",
+      "time": "Sun, 06 Dec 2026 08:00:00 GMT"
     }
   ],
   "xTracksideFeed": [
     {
-      "author": "Formula 1",
+      "author": "GPFans",
       "handle": "NewsRadar",
       "type": "Media Outlet",
       "weight": 0.8,
-      "text": "Why the Hungarian Grand Prix is special - Formula 1",
+      "text": "Lewis Hamilton slammed by Clarkson as Ferrari face major rejection - F1 News Today - GPFans",
       "likes": "N/A",
       "retweets": "N/A",
-      "time": "Mon, 21 Dec 2026 09:06:58 GMT"
+      "time": "Mon, 21 Dec 2026 15:37:17 GMT"
     },
     {
-      "author": "Oracle Red Bull Racing",
+      "author": "Yahoo Sports",
       "handle": "NewsRadar",
       "type": "Media Outlet",
       "weight": 0.8,
-      "text": "How Did Max Win From P10 in Hungary?! | Fasterclass - Oracle Red Bull Racing",
+      "text": "F1 2027: Schedule of All Races for Next Year - Yahoo Sports",
       "likes": "N/A",
       "retweets": "N/A",
-      "time": "Mon, 21 Dec 2026 09:00:00 GMT"
+      "time": "Tue, 22 Dec 2026 00:08:00 GMT"
     },
     {
-      "author": "https://www.autohebdof1.com/",
+      "author": "Crash.net",
       "handle": "NewsRadar",
       "type": "Media Outlet",
       "weight": 0.8,
-      "text": "Hannah Schmitz details Max Verstappen's spectacular comeback at the 2022 Hungarian GP - https://www.autohebdof1.com/",
+      "text": "Max Verstappen\u2019s former race engineer had \u2018given up all hope\u2019 at 2021 Abu Dhabi GP - Crash.net",
       "likes": "N/A",
       "retweets": "N/A",
-      "time": "Mon, 21 Dec 2026 11:08:03 GMT"
-    },
-    {
-      "author": "Formula 1",
-      "handle": "NewsRadar",
-      "type": "Media Outlet",
-      "weight": 0.8,
-      "text": "What time is the 2026 Hungarian GP and how can I watch it? - Formula 1",
-      "likes": "N/A",
-      "retweets": "N/A",
-      "time": "Fri, 18 Dec 2026 23:47:59 GMT"
+      "time": "Mon, 21 Dec 2026 09:30:00 GMT"
     },
     {
       "author": "Formula 1",
       "handle": "NewsRadar",
       "type": "Media Outlet",
       "weight": 0.8,
-      "text": "Norris beats Verstappen and Antonelli to victory in Hungary - Formula 1",
+      "text": "Formula 1 celebrates record-breaking 2026 season - Formula 1",
       "likes": "N/A",
       "retweets": "N/A",
-      "time": "Sun, 26 Jul 2026 07:00:00 GMT"
+      "time": "Mon, 21 Dec 2026 10:08:00 GMT"
+    },
+    {
+      "author": "ESPN",
+      "handle": "NewsRadar",
+      "type": "Media Outlet",
+      "weight": 0.8,
+      "text": "Abu Dhabi Grand Prix results: Max Verstappen claims lead from Oscar Piastri to win - as it happened - ESPN",
+      "likes": "N/A",
+      "retweets": "N/A",
+      "time": "Sun, 06 Dec 2026 08:00:00 GMT"
     }
   ]
 }
