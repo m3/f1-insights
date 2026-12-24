@@ -5,7 +5,7 @@
   "monitoredAccountsCount": 11,
   "youtubeSourcesCount": 5,
   "trendingHashtags": [
-    "#HungarianGrandPrix",
+    "#AbuDhabiGrandPrix",
     "#F1",
     "#F12026",
     "#Formula1",
@@ -122,106 +122,106 @@
   ],
   "breakingNewsTweets": [
     {
-      "author": "Formula 1",
+      "author": "Crash.net",
       "handle": "NewsRadar",
       "type": "Media Outlet",
       "weight": 0.8,
-      "text": "Why the Hungarian Grand Prix is special - Formula 1",
+      "text": "Max Verstappen\u2019s former race engineer had \u2018given up all hope\u2019 at 2021 Abu Dhabi GP - Crash.net",
       "likes": "N/A",
       "retweets": "N/A",
-      "time": "Wed, 23 Dec 2026 02:54:45 GMT"
+      "time": "Mon, 21 Dec 2026 09:30:00 GMT"
+    },
+    {
+      "author": "Yahoo Sports",
+      "handle": "NewsRadar",
+      "type": "Media Outlet",
+      "weight": 0.8,
+      "text": "George Russell Says F1 Champion Antonelli Has More Merit to Do What He Wants - Yahoo Sports",
+      "likes": "N/A",
+      "retweets": "N/A",
+      "time": "Tue, 22 Dec 2026 23:30:00 GMT"
     },
     {
       "author": "Formula 1",
       "handle": "NewsRadar",
       "type": "Media Outlet",
       "weight": 0.8,
-      "text": "What time is the 2026 Hungarian GP and how can I watch it? - Formula 1",
+      "text": "Race Highlights: 2026 Abu Dhabi Grand Prix - Formula 1",
       "likes": "N/A",
       "retweets": "N/A",
-      "time": "Tue, 22 Dec 2026 21:08:05 GMT"
+      "time": "Sun, 06 Dec 2026 08:00:00 GMT"
     },
     {
-      "author": "Formula 1",
+      "author": "F1 Oversteer",
       "handle": "NewsRadar",
       "type": "Media Outlet",
       "weight": 0.8,
-      "text": "Norris beats Verstappen and Antonelli to victory in Hungary - Formula 1",
+      "text": "Christian Horner wants to help Lewis Hamilton avenge Abu Dhabi 2021 together at Ferrari - F1 Oversteer",
       "likes": "N/A",
       "retweets": "N/A",
-      "time": "Sun, 26 Jul 2026 07:00:00 GMT"
+      "time": "Wed, 23 Dec 2026 18:00:00 GMT"
     },
     {
-      "author": "Formula 1",
+      "author": "Sky Sports",
       "handle": "NewsRadar",
       "type": "Media Outlet",
       "weight": 0.8,
-      "text": "Facts, stats and trivia ahead of the 2026 Hungarian GP - Formula 1",
+      "text": "McLaren fail to overturn Lando Norris' Abu Dhabi Grand Prix penalty as Red Bull retain third place in Constructors' Championship - Sky Sports",
       "likes": "N/A",
       "retweets": "N/A",
-      "time": "Thu, 23 Jul 2026 07:00:00 GMT"
-    },
-    {
-      "author": "Formula 1",
-      "handle": "NewsRadar",
-      "type": "Media Outlet",
-      "weight": 0.8,
-      "text": "What is the weather forecast for the 2026 Hungarian Grand Prix? - Formula 1",
-      "likes": "N/A",
-      "retweets": "N/A",
-      "time": "Wed, 22 Jul 2026 07:00:00 GMT"
+      "time": "Sat, 12 Dec 2026 08:00:00 GMT"
     }
   ],
   "xTracksideFeed": [
     {
-      "author": "Formula 1",
+      "author": "Crash.net",
       "handle": "NewsRadar",
       "type": "Media Outlet",
       "weight": 0.8,
-      "text": "Why the Hungarian Grand Prix is special - Formula 1",
+      "text": "Max Verstappen\u2019s former race engineer had \u2018given up all hope\u2019 at 2021 Abu Dhabi GP - Crash.net",
       "likes": "N/A",
       "retweets": "N/A",
-      "time": "Wed, 23 Dec 2026 02:54:45 GMT"
+      "time": "Mon, 21 Dec 2026 09:30:00 GMT"
+    },
+    {
+      "author": "Yahoo Sports",
+      "handle": "NewsRadar",
+      "type": "Media Outlet",
+      "weight": 0.8,
+      "text": "George Russell Says F1 Champion Antonelli Has More Merit to Do What He Wants - Yahoo Sports",
+      "likes": "N/A",
+      "retweets": "N/A",
+      "time": "Tue, 22 Dec 2026 23:30:00 GMT"
     },
     {
       "author": "Formula 1",
       "handle": "NewsRadar",
       "type": "Media Outlet",
       "weight": 0.8,
-      "text": "What time is the 2026 Hungarian GP and how can I watch it? - Formula 1",
+      "text": "Race Highlights: 2026 Abu Dhabi Grand Prix - Formula 1",
       "likes": "N/A",
       "retweets": "N/A",
-      "time": "Tue, 22 Dec 2026 21:08:05 GMT"
+      "time": "Sun, 06 Dec 2026 08:00:00 GMT"
     },
     {
-      "author": "Formula 1",
+      "author": "F1 Oversteer",
       "handle": "NewsRadar",
       "type": "Media Outlet",
       "weight": 0.8,
-      "text": "Norris beats Verstappen and Antonelli to victory in Hungary - Formula 1",
+      "text": "Christian Horner wants to help Lewis Hamilton avenge Abu Dhabi 2021 together at Ferrari - F1 Oversteer",
       "likes": "N/A",
       "retweets": "N/A",
-      "time": "Sun, 26 Jul 2026 07:00:00 GMT"
+      "time": "Wed, 23 Dec 2026 18:00:00 GMT"
     },
     {
-      "author": "Formula 1",
+      "author": "Sky Sports",
       "handle": "NewsRadar",
       "type": "Media Outlet",
       "weight": 0.8,
-      "text": "Facts, stats and trivia ahead of the 2026 Hungarian GP - Formula 1",
+      "text": "McLaren fail to overturn Lando Norris' Abu Dhabi Grand Prix penalty as Red Bull retain third place in Constructors' Championship - Sky Sports",
       "likes": "N/A",
       "retweets": "N/A",
-      "time": "Thu, 23 Jul 2026 07:00:00 GMT"
-    },
-    {
-      "author": "Formula 1",
-      "handle": "NewsRadar",
-      "type": "Media Outlet",
-      "weight": 0.8,
-      "text": "What is the weather forecast for the 2026 Hungarian Grand Prix? - Formula 1",
-      "likes": "N/A",
-      "retweets": "N/A",
-      "time": "Wed, 22 Jul 2026 07:00:00 GMT"
+      "time": "Sat, 12 Dec 2026 08:00:00 GMT"
     }
   ]
 }
