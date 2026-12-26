@@ -1,11 +1,11 @@
 {
   "version": "2026.3",
-  "overallSentiment": "POSITIVE",
-  "sentimentScore": 65,
+  "overallSentiment": "NEUTRAL",
+  "sentimentScore": 60,
   "monitoredAccountsCount": 11,
   "youtubeSourcesCount": 5,
   "trendingHashtags": [
-    "#AbuDhabiGrandPrix",
+    "#HungarianGrandPrix",
     "#F1",
     "#F12026",
     "#Formula1",
@@ -70,7 +70,7 @@
       "code": "NOR",
       "handle": "LandoNorris",
       "team": "McLaren",
-      "score": 75,
+      "score": 70,
       "sentiment": "Mixed",
       "buzz": "Monitored engagement around @LandoNorris"
     },
@@ -79,7 +79,7 @@
       "code": "PIA",
       "handle": "OscarPiastri",
       "team": "McLaren",
-      "score": 71,
+      "score": 66,
       "sentiment": "Mixed",
       "buzz": "Monitored engagement around @OscarPiastri"
     },
@@ -88,7 +88,7 @@
       "code": "LEC",
       "handle": "Charles_Leclerc",
       "team": "Ferrari",
-      "score": 67,
+      "score": 62,
       "sentiment": "Mixed",
       "buzz": "Monitored engagement around @Charles_Leclerc"
     },
@@ -97,7 +97,7 @@
       "code": "HAM",
       "handle": "LewisHamilton",
       "team": "Ferrari",
-      "score": 63,
+      "score": 58,
       "sentiment": "Mixed",
       "buzz": "Monitored engagement around @LewisHamilton"
     },
@@ -106,7 +106,7 @@
       "code": "VER",
       "handle": "Max33Verstappen",
       "team": "Red Bull",
-      "score": 59,
+      "score": 54,
       "sentiment": "Mixed",
       "buzz": "Monitored engagement around @Max33Verstappen"
     },
@@ -115,113 +115,113 @@
       "code": "LAW",
       "handle": "LiamLawson30",
       "team": "Red Bull",
-      "score": 55,
+      "score": 50,
       "sentiment": "Mixed",
       "buzz": "Monitored engagement around @LiamLawson30"
     }
   ],
   "breakingNewsTweets": [
     {
-      "author": "Sky Sports",
+      "author": "Formula 1",
       "handle": "NewsRadar",
       "type": "Media Outlet",
       "weight": 0.8,
-      "text": "F1 2026 awards: Best race, best radio, biggest shock, best Grid Walk moment and more from this season in Formula 1 - Sky Sports",
+      "text": "Why the Hungarian Grand Prix is special - Formula 1",
       "likes": "N/A",
       "retweets": "N/A",
-      "time": "Thu, 24 Dec 2026 15:44:06 GMT"
+      "time": "Mon, 21 Dec 2026 09:06:59 GMT"
     },
     {
-      "author": "GPblog",
+      "author": "autohebdof1.com",
       "handle": "NewsRadar",
       "type": "Media Outlet",
       "weight": 0.8,
-      "text": "Piastri tipped to lead rival F1 team as Verstappen reveals Christmas gripe | F1 Today - GPblog",
+      "text": "Flashback 2026 \u2013 July 26: The return of champion Lando Norris at the Hungarian Grand Prix - autohebdof1.com",
       "likes": "N/A",
       "retweets": "N/A",
-      "time": "Fri, 25 Dec 2026 19:47:08 GMT"
+      "time": "Sat, 26 Dec 2026 08:30:31 GMT"
     },
     {
-      "author": "ESPN",
+      "author": "RacingNews365",
       "handle": "NewsRadar",
       "type": "Media Outlet",
       "weight": 0.8,
-      "text": "Abu Dhabi Grand Prix results: Max Verstappen claims lead from Oscar Piastri to win - as it happened - ESPN",
+      "text": "10 ridiculous F1 grand prix results you would struggle to make up - RacingNews365",
       "likes": "N/A",
       "retweets": "N/A",
-      "time": "Sun, 06 Dec 2026 08:00:00 GMT"
+      "time": "Sat, 26 Dec 2026 10:00:00 GMT"
     },
     {
-      "author": "F1 Oversteer",
+      "author": "Formula 1",
       "handle": "NewsRadar",
       "type": "Media Outlet",
       "weight": 0.8,
-      "text": "Max Verstappen owes Oscar Piastri for his role in the overtake that 'proves he is the GOAT' of F1 - F1 Oversteer",
+      "text": "What time is the 2026 Hungarian GP and how can I watch it? - Formula 1",
       "likes": "N/A",
       "retweets": "N/A",
-      "time": "Wed, 23 Dec 2026 20:00:00 GMT"
+      "time": "Fri, 18 Dec 2026 23:47:59 GMT"
     },
     {
-      "author": "GPFans",
+      "author": "Formula 1",
       "handle": "NewsRadar",
       "type": "Media Outlet",
       "weight": 0.8,
-      "text": "F1 star says Lewis Hamilton title rivalry left him unable to eat anything but Frosties - GPFans",
+      "text": "Norris beats Verstappen and Antonelli to victory in Hungary - Formula 1",
       "likes": "N/A",
       "retweets": "N/A",
-      "time": "Fri, 25 Dec 2026 15:58:00 GMT"
+      "time": "Sun, 26 Jul 2026 07:00:00 GMT"
     }
   ],
   "xTracksideFeed": [
     {
-      "author": "Sky Sports",
+      "author": "Formula 1",
       "handle": "NewsRadar",
       "type": "Media Outlet",
       "weight": 0.8,
-      "text": "F1 2026 awards: Best race, best radio, biggest shock, best Grid Walk moment and more from this season in Formula 1 - Sky Sports",
+      "text": "Why the Hungarian Grand Prix is special - Formula 1",
       "likes": "N/A",
       "retweets": "N/A",
-      "time": "Thu, 24 Dec 2026 15:44:06 GMT"
+      "time": "Mon, 21 Dec 2026 09:06:59 GMT"
     },
     {
-      "author": "GPblog",
+      "author": "autohebdof1.com",
       "handle": "NewsRadar",
       "type": "Media Outlet",
       "weight": 0.8,
-      "text": "Piastri tipped to lead rival F1 team as Verstappen reveals Christmas gripe | F1 Today - GPblog",
+      "text": "Flashback 2026 \u2013 July 26: The return of champion Lando Norris at the Hungarian Grand Prix - autohebdof1.com",
       "likes": "N/A",
       "retweets": "N/A",
-      "time": "Fri, 25 Dec 2026 19:47:08 GMT"
+      "time": "Sat, 26 Dec 2026 08:30:31 GMT"
     },
     {
-      "author": "ESPN",
+      "author": "RacingNews365",
       "handle": "NewsRadar",
       "type": "Media Outlet",
       "weight": 0.8,
-      "text": "Abu Dhabi Grand Prix results: Max Verstappen claims lead from Oscar Piastri to win - as it happened - ESPN",
+      "text": "10 ridiculous F1 grand prix results you would struggle to make up - RacingNews365",
       "likes": "N/A",
       "retweets": "N/A",
-      "time": "Sun, 06 Dec 2026 08:00:00 GMT"
+      "time": "Sat, 26 Dec 2026 10:00:00 GMT"
     },
     {
-      "author": "F1 Oversteer",
+      "author": "Formula 1",
       "handle": "NewsRadar",
       "type": "Media Outlet",
       "weight": 0.8,
-      "text": "Max Verstappen owes Oscar Piastri for his role in the overtake that 'proves he is the GOAT' of F1 - F1 Oversteer",
+      "text": "What time is the 2026 Hungarian GP and how can I watch it? - Formula 1",
       "likes": "N/A",
       "retweets": "N/A",
-      "time": "Wed, 23 Dec 2026 20:00:00 GMT"
+      "time": "Fri, 18 Dec 2026 23:47:59 GMT"
     },
     {
-      "author": "GPFans",
+      "author": "Formula 1",
       "handle": "NewsRadar",
       "type": "Media Outlet",
       "weight": 0.8,
-      "text": "F1 star says Lewis Hamilton title rivalry left him unable to eat anything but Frosties - GPFans",
+      "text": "Norris beats Verstappen and Antonelli to victory in Hungary - Formula 1",
       "likes": "N/A",
       "retweets": "N/A",
-      "time": "Fri, 25 Dec 2026 15:58:00 GMT"
+      "time": "Sun, 26 Jul 2026 07:00:00 GMT"
     }
   ]
 }
