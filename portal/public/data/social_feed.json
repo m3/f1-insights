@@ -1,11 +1,11 @@
 {
   "version": "2026.3",
-  "overallSentiment": "NEUTRAL",
-  "sentimentScore": 60,
+  "overallSentiment": "POSITIVE",
+  "sentimentScore": 66,
   "monitoredAccountsCount": 11,
   "youtubeSourcesCount": 5,
   "trendingHashtags": [
-    "#HungarianGrandPrix",
+    "#AbuDhabiGrandPrix",
     "#F1",
     "#F12026",
     "#Formula1",
@@ -70,7 +70,7 @@
       "code": "NOR",
       "handle": "LandoNorris",
       "team": "McLaren",
-      "score": 70,
+      "score": 76,
       "sentiment": "Mixed",
       "buzz": "Monitored engagement around @LandoNorris"
     },
@@ -79,7 +79,7 @@
       "code": "PIA",
       "handle": "OscarPiastri",
       "team": "McLaren",
-      "score": 66,
+      "score": 72,
       "sentiment": "Mixed",
       "buzz": "Monitored engagement around @OscarPiastri"
     },
@@ -88,7 +88,7 @@
       "code": "LEC",
       "handle": "Charles_Leclerc",
       "team": "Ferrari",
-      "score": 62,
+      "score": 68,
       "sentiment": "Mixed",
       "buzz": "Monitored engagement around @Charles_Leclerc"
     },
@@ -97,7 +97,7 @@
       "code": "HAM",
       "handle": "LewisHamilton",
       "team": "Ferrari",
-      "score": 58,
+      "score": 64,
       "sentiment": "Mixed",
       "buzz": "Monitored engagement around @LewisHamilton"
     },
@@ -106,7 +106,7 @@
       "code": "VER",
       "handle": "Max33Verstappen",
       "team": "Red Bull",
-      "score": 54,
+      "score": 60,
       "sentiment": "Mixed",
       "buzz": "Monitored engagement around @Max33Verstappen"
     },
@@ -115,113 +115,113 @@
       "code": "LAW",
       "handle": "LiamLawson30",
       "team": "Red Bull",
-      "score": 50,
+      "score": 56,
       "sentiment": "Mixed",
       "buzz": "Monitored engagement around @LiamLawson30"
     }
   ],
   "breakingNewsTweets": [
     {
-      "author": "Formula 1",
+      "author": "GPblog",
       "handle": "NewsRadar",
       "type": "Media Outlet",
       "weight": 0.8,
-      "text": "Why the Hungarian Grand Prix is special - Formula 1",
+      "text": "Russell urged to \u2018do a Nico Rosberg\u2019 to turn the tables on Antonelli - GPblog",
       "likes": "N/A",
       "retweets": "N/A",
-      "time": "Mon, 21 Dec 2026 09:06:59 GMT"
+      "time": "Sat, 26 Dec 2026 08:02:09 GMT"
     },
     {
-      "author": "autohebdof1.com",
+      "author": "Sky Sports",
       "handle": "NewsRadar",
       "type": "Media Outlet",
       "weight": 0.8,
-      "text": "Flashback 2026 \u2013 July 26: The return of champion Lando Norris at the Hungarian Grand Prix - autohebdof1.com",
+      "text": "F1 2026 awards: Best race, best radio, biggest shock, best Grid Walk moment and more from this season in Formula 1 - Sky Sports",
       "likes": "N/A",
       "retweets": "N/A",
-      "time": "Sat, 26 Dec 2026 08:30:31 GMT"
+      "time": "Thu, 24 Dec 2026 15:44:06 GMT"
     },
     {
-      "author": "RacingNews365",
+      "author": "Grandprix.com",
       "handle": "NewsRadar",
       "type": "Media Outlet",
       "weight": 0.8,
-      "text": "10 ridiculous F1 grand prix results you would struggle to make up - RacingNews365",
+      "text": "Leclerc says the F1 calendar has reached its limit - Grandprix.com",
       "likes": "N/A",
       "retweets": "N/A",
-      "time": "Sat, 26 Dec 2026 10:00:00 GMT"
+      "time": "Sat, 26 Dec 2026 12:00:00 GMT"
     },
     {
-      "author": "Formula 1",
+      "author": "ESPN",
       "handle": "NewsRadar",
       "type": "Media Outlet",
       "weight": 0.8,
-      "text": "What time is the 2026 Hungarian GP and how can I watch it? - Formula 1",
+      "text": "Abu Dhabi Grand Prix results: Max Verstappen claims lead from Oscar Piastri to win - as it happened - ESPN",
       "likes": "N/A",
       "retweets": "N/A",
-      "time": "Fri, 18 Dec 2026 23:47:59 GMT"
+      "time": "Sun, 06 Dec 2026 08:00:00 GMT"
     },
     {
-      "author": "Formula 1",
+      "author": "Autosport",
       "handle": "NewsRadar",
       "type": "Media Outlet",
       "weight": 0.8,
-      "text": "Norris beats Verstappen and Antonelli to victory in Hungary - Formula 1",
+      "text": "Why 2026 could be the start of an Antonelli-defined new era - Autosport",
       "likes": "N/A",
       "retweets": "N/A",
-      "time": "Sun, 26 Jul 2026 07:00:00 GMT"
+      "time": "Sat, 26 Dec 2026 10:22:32 GMT"
     }
   ],
   "xTracksideFeed": [
     {
-      "author": "Formula 1",
+      "author": "GPblog",
       "handle": "NewsRadar",
       "type": "Media Outlet",
       "weight": 0.8,
-      "text": "Why the Hungarian Grand Prix is special - Formula 1",
+      "text": "Russell urged to \u2018do a Nico Rosberg\u2019 to turn the tables on Antonelli - GPblog",
       "likes": "N/A",
       "retweets": "N/A",
-      "time": "Mon, 21 Dec 2026 09:06:59 GMT"
+      "time": "Sat, 26 Dec 2026 08:02:09 GMT"
     },
     {
-      "author": "autohebdof1.com",
+      "author": "Sky Sports",
       "handle": "NewsRadar",
       "type": "Media Outlet",
       "weight": 0.8,
-      "text": "Flashback 2026 \u2013 July 26: The return of champion Lando Norris at the Hungarian Grand Prix - autohebdof1.com",
+      "text": "F1 2026 awards: Best race, best radio, biggest shock, best Grid Walk moment and more from this season in Formula 1 - Sky Sports",
       "likes": "N/A",
       "retweets": "N/A",
-      "time": "Sat, 26 Dec 2026 08:30:31 GMT"
+      "time": "Thu, 24 Dec 2026 15:44:06 GMT"
     },
     {
-      "author": "RacingNews365",
+      "author": "Grandprix.com",
       "handle": "NewsRadar",
       "type": "Media Outlet",
       "weight": 0.8,
-      "text": "10 ridiculous F1 grand prix results you would struggle to make up - RacingNews365",
+      "text": "Leclerc says the F1 calendar has reached its limit - Grandprix.com",
       "likes": "N/A",
       "retweets": "N/A",
-      "time": "Sat, 26 Dec 2026 10:00:00 GMT"
+      "time": "Sat, 26 Dec 2026 12:00:00 GMT"
     },
     {
-      "author": "Formula 1",
+      "author": "ESPN",
       "handle": "NewsRadar",
       "type": "Media Outlet",
       "weight": 0.8,
-      "text": "What time is the 2026 Hungarian GP and how can I watch it? - Formula 1",
+      "text": "Abu Dhabi Grand Prix results: Max Verstappen claims lead from Oscar Piastri to win - as it happened - ESPN",
       "likes": "N/A",
       "retweets": "N/A",
-      "time": "Fri, 18 Dec 2026 23:47:59 GMT"
+      "time": "Sun, 06 Dec 2026 08:00:00 GMT"
     },
     {
-      "author": "Formula 1",
+      "author": "Autosport",
       "handle": "NewsRadar",
       "type": "Media Outlet",
       "weight": 0.8,
-      "text": "Norris beats Verstappen and Antonelli to victory in Hungary - Formula 1",
+      "text": "Why 2026 could be the start of an Antonelli-defined new era - Autosport",
       "likes": "N/A",
       "retweets": "N/A",
-      "time": "Sun, 26 Jul 2026 07:00:00 GMT"
+      "time": "Sat, 26 Dec 2026 10:22:32 GMT"
     }
   ]
 }
