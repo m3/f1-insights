@@ -132,16 +132,6 @@
       "time": "Wed, 23 Dec 2026 02:54:46 GMT"
     },
     {
-      "author": "Reuters Connect",
-      "handle": "NewsRadar",
-      "type": "Media Outlet",
-      "weight": 0.8,
-      "text": "F1 Hungarian Grand Prix 2026 Practice 3 And Qualifying - Reuters Connect",
-      "likes": "N/A",
-      "retweets": "N/A",
-      "time": "Mon, 28 Dec 2026 20:50:07 GMT"
-    },
-    {
       "author": "McLaren",
       "handle": "NewsRadar",
       "type": "Media Outlet",
@@ -170,6 +160,16 @@
       "likes": "N/A",
       "retweets": "N/A",
       "time": "Thu, 23 Jul 2026 07:00:00 GMT"
+    },
+    {
+      "author": "Formula 1",
+      "handle": "NewsRadar",
+      "type": "Media Outlet",
+      "weight": 0.8,
+      "text": "What is the weather forecast for the Hungarian Grand Prix? - Formula 1",
+      "likes": "N/A",
+      "retweets": "N/A",
+      "time": "Wed, 22 Jul 2026 07:00:00 GMT"
     }
   ],
   "xTracksideFeed": [
@@ -184,16 +184,6 @@
       "time": "Wed, 23 Dec 2026 02:54:46 GMT"
     },
     {
-      "author": "Reuters Connect",
-      "handle": "NewsRadar",
-      "type": "Media Outlet",
-      "weight": 0.8,
-      "text": "F1 Hungarian Grand Prix 2026 Practice 3 And Qualifying - Reuters Connect",
-      "likes": "N/A",
-      "retweets": "N/A",
-      "time": "Mon, 28 Dec 2026 20:50:07 GMT"
-    },
-    {
       "author": "McLaren",
       "handle": "NewsRadar",
       "type": "Media Outlet",
@@ -222,6 +212,16 @@
       "likes": "N/A",
       "retweets": "N/A",
       "time": "Thu, 23 Jul 2026 07:00:00 GMT"
+    },
+    {
+      "author": "Formula 1",
+      "handle": "NewsRadar",
+      "type": "Media Outlet",
+      "weight": 0.8,
+      "text": "What is the weather forecast for the Hungarian Grand Prix? - Formula 1",
+      "likes": "N/A",
+      "retweets": "N/A",
+      "time": "Wed, 22 Jul 2026 07:00:00 GMT"
     }
   ]
 }
