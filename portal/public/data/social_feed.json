@@ -1,7 +1,7 @@
 {
   "version": "2026.3",
   "overallSentiment": "POSITIVE",
-  "sentimentScore": 64,
+  "sentimentScore": 62,
   "monitoredAccountsCount": 11,
   "youtubeSourcesCount": 5,
   "trendingHashtags": [
@@ -70,7 +70,7 @@
       "code": "NOR",
       "handle": "LandoNorris",
       "team": "McLaren",
-      "score": 74,
+      "score": 72,
       "sentiment": "Mixed",
       "buzz": "Monitored engagement around @LandoNorris"
     },
@@ -79,7 +79,7 @@
       "code": "PIA",
       "handle": "OscarPiastri",
       "team": "McLaren",
-      "score": 70,
+      "score": 68,
       "sentiment": "Mixed",
       "buzz": "Monitored engagement around @OscarPiastri"
     },
@@ -88,7 +88,7 @@
       "code": "LEC",
       "handle": "Charles_Leclerc",
       "team": "Ferrari",
-      "score": 66,
+      "score": 64,
       "sentiment": "Mixed",
       "buzz": "Monitored engagement around @Charles_Leclerc"
     },
@@ -97,7 +97,7 @@
       "code": "HAM",
       "handle": "LewisHamilton",
       "team": "Ferrari",
-      "score": 62,
+      "score": 60,
       "sentiment": "Mixed",
       "buzz": "Monitored engagement around @LewisHamilton"
     },
@@ -106,7 +106,7 @@
       "code": "VER",
       "handle": "Max33Verstappen",
       "team": "Red Bull",
-      "score": 58,
+      "score": 56,
       "sentiment": "Mixed",
       "buzz": "Monitored engagement around @Max33Verstappen"
     },
@@ -115,7 +115,7 @@
       "code": "LAW",
       "handle": "LiamLawson30",
       "team": "Red Bull",
-      "score": 54,
+      "score": 52,
       "sentiment": "Mixed",
       "buzz": "Monitored engagement around @LiamLawson30"
     }
@@ -132,6 +132,16 @@
       "time": "Wed, 23 Dec 2026 02:54:46 GMT"
     },
     {
+      "author": "ESPN Philippines",
+      "handle": "NewsRadar",
+      "type": "Media Outlet",
+      "weight": 0.8,
+      "text": "2027 Aramco Hungarian Grand Prix F1 Live Race Coverage - ESPN Philippines",
+      "likes": "N/A",
+      "retweets": "N/A",
+      "time": "Fri, 01 Jan 2027 11:18:50 GMT"
+    },
+    {
       "author": "McLaren",
       "handle": "NewsRadar",
       "type": "Media Outlet",
@@ -160,16 +170,6 @@
       "likes": "N/A",
       "retweets": "N/A",
       "time": "Thu, 23 Jul 2026 07:00:00 GMT"
-    },
-    {
-      "author": "Formula 1",
-      "handle": "NewsRadar",
-      "type": "Media Outlet",
-      "weight": 0.8,
-      "text": "What is the weather forecast for the Hungarian Grand Prix? - Formula 1",
-      "likes": "N/A",
-      "retweets": "N/A",
-      "time": "Wed, 22 Jul 2026 07:00:00 GMT"
     }
   ],
   "xTracksideFeed": [
@@ -184,6 +184,16 @@
       "time": "Wed, 23 Dec 2026 02:54:46 GMT"
     },
     {
+      "author": "ESPN Philippines",
+      "handle": "NewsRadar",
+      "type": "Media Outlet",
+      "weight": 0.8,
+      "text": "2027 Aramco Hungarian Grand Prix F1 Live Race Coverage - ESPN Philippines",
+      "likes": "N/A",
+      "retweets": "N/A",
+      "time": "Fri, 01 Jan 2027 11:18:50 GMT"
+    },
+    {
       "author": "McLaren",
       "handle": "NewsRadar",
       "type": "Media Outlet",
@@ -212,16 +222,6 @@
       "likes": "N/A",
       "retweets": "N/A",
       "time": "Thu, 23 Jul 2026 07:00:00 GMT"
-    },
-    {
-      "author": "Formula 1",
-      "handle": "NewsRadar",
-      "type": "Media Outlet",
-      "weight": 0.8,
-      "text": "What is the weather forecast for the Hungarian Grand Prix? - Formula 1",
-      "likes": "N/A",
-      "retweets": "N/A",
-      "time": "Wed, 22 Jul 2026 07:00:00 GMT"
     }
   ]
 }
