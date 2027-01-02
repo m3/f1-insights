@@ -1,10 +1,10 @@
 {
   "type": "POST_RACE",
-  "title": "Post-Race Debrief: Grand Prix",
-  "raceName": "Grand Prix",
-  "circuitName": "Circuit",
-  "date": "Recent Weekend",
-  "generatedAt": "2027-01-02T13:06:05.599698",
+  "title": "Post-Race Debrief: Bahrain Grand Prix",
+  "raceName": "Bahrain Grand Prix",
+  "circuitName": "Bahrain International Circuit",
+  "date": "2027-03-14",
+  "generatedAt": "2027-01-02T19:01:37.637186",
   "facts": [],
   "teammateBattles": [],
   "topStandings": [
@@ -129,5 +129,5 @@
       ]
     }
   ],
-  "markdown": "# \ud83c\udfc1 F1 POST-RACE DEBRIEF: GRAND PRIX\n**Location**: Circuit | **Date**: Recent Weekend\n\n> *Deterministic Data Brief for the Grand Prix*\n\n---\n\n### \ud83d\udcca TELEMETRY & STRATEGY RECAP\n### \u2694\ufe0f TEAMMATE HEAD-TO-HEAD BATTLES\n"
+  "markdown": "# \ud83c\udfc1 F1 POST-RACE DEBRIEF: BAHRAIN GRAND PRIX\n**Location**: Bahrain International Circuit | **Date**: 2027-03-14\n\n> *Deterministic Data Brief for the Bahrain Grand Prix*\n\n---\n\n### \ud83d\udcca TELEMETRY & STRATEGY RECAP\n### \u2694\ufe0f TEAMMATE HEAD-TO-HEAD BATTLES\n"
 }

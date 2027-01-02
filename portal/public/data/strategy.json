@@ -1,7 +1,68 @@
 {
   "gridPenalties": {
     "startingGridImpacts": [],
-    "inRaceTimePenalties": []
+    "inRaceTimePenalties": [
+      {
+        "message": "CAR 16 (LEC) LAP DELETED - TRACK LIMITS AT TURN 12 LAP 3 16:41:20 (PIT)",
+        "lap": 6,
+        "category": "Track Limits"
+      },
+      {
+        "message": "FIA STEWARDS: TURN 9 INCIDENT INVOLVING CARS 16 (LEC) AND 27 (HUL) REVIEWED NO FURTHER INVESTIGATION - CAUSING A COLLISION (16:40:50)",
+        "lap": 8,
+        "category": "Steward Decision"
+      },
+      {
+        "message": "CAR 27 (HUL) LAP DELETED - TRACK LIMITS AT TURN 12 LAP 8 16:50:34 (PIT)",
+        "lap": 10,
+        "category": "Track Limits"
+      },
+      {
+        "message": "FIA STEWARDS: INCIDENT INVOLVING CAR 14 (ALO) REVIEWED NO FURTHER INVESTIGATION - FALSE START - MOVING BEFORE SIGNAL (16:39:27)",
+        "lap": 16,
+        "category": "Steward Decision"
+      },
+      {
+        "message": "FIA STEWARDS: TURN 2 INCIDENT INVOLVING CARS 5 (BOR) AND 55 (SAI) UNDER INVESTIGATION - CAUSING A COLLISION (17:01:01)",
+        "lap": 17,
+        "category": "Steward Decision"
+      },
+      {
+        "message": "FIA STEWARDS: 10 SECOND TIME PENALTY FOR CAR 5 (BOR) - CAUSING A COLLISION (17:01:01)",
+        "lap": 21,
+        "category": "Other"
+      },
+      {
+        "message": "FIA STEWARDS: 10 SECOND TIME PENALTY FOR CAR 5 (BOR) - CAUSING A COLLISION (17:01:01)",
+        "lap": 21,
+        "category": "Steward Decision"
+      },
+      {
+        "message": "FIA STEWARDS: INCIDENT INVOLVING CAR 23 (ALB) WILL BE INVESTIGATED AFTER THE RACE - DRIVING ERRATICALLY (16:53:01)",
+        "lap": 23,
+        "category": "Steward Decision"
+      },
+      {
+        "message": "FIA STEWARDS: INCIDENT INVOLVING CAR 27 (HUL) WILL BE INVESTIGATED AFTER THE RACE - UNSAFE RELEASE (17:35:56)",
+        "lap": 38,
+        "category": "Steward Decision"
+      },
+      {
+        "message": "FIA STEWARDS: PENALTY SERVED - 10 SECOND TIME PENALTY FOR CAR 5 (BOR) - CAUSING A COLLISION (17:01:01)",
+        "lap": 39,
+        "category": "Other"
+      },
+      {
+        "message": "FIA STEWARDS: PENALTY SERVED - 10 SECOND TIME PENALTY FOR CAR 5 (BOR) - CAUSING A COLLISION (17:01:01)",
+        "lap": 39,
+        "category": "Steward Decision"
+      },
+      {
+        "message": "FIA STEWARDS: TURN 1 INCIDENT INVOLVING CAR 1 (NOR) WILL BE INVESTIGATED AFTER THE RACE - DRIVING ERRATICALLY (18:08:52)",
+        "lap": 55,
+        "category": "Steward Decision"
+      }
+    ]
   },
   "penaltyWatch": {
     "high_risk_drivers": [],

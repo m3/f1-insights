@@ -1,9 +1,9 @@
 {
   "sectorMatrix": [],
   "circuitSpecs": {
-    "circuitName": "Grand Prix Circuit",
-    "circuitId": "",
-    "lat": null,
-    "lng": null
+    "circuitName": "Bahrain International Circuit",
+    "circuitId": "bahrain",
+    "lat": "26.0325",
+    "lng": "50.5106"
   }
 }
