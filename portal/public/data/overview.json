@@ -1,6 +1,6 @@
 {
   "schema_version": "5.0",
-  "updatedAt": "2027-01-02T13:11:53.919016Z",
+  "updatedAt": "2027-01-02T18:56:52.888546Z",
   "timeline": {
     "format": "standard",
     "macroState": "PRE_WEEKEND",
@@ -965,16 +965,6 @@
     ],
     "breakingNewsTweets": [
       {
-        "author": "ESPN",
-        "handle": "NewsRadar",
-        "type": "Media Outlet",
-        "weight": 0.8,
-        "text": "2027 Aramco Hungarian Grand Prix F1 Live Race Coverage - ESPN",
-        "likes": "N/A",
-        "retweets": "N/A",
-        "time": "Fri, 01 Jan 2027 23:37:33 GMT"
-      },
-      {
         "author": "GPblog",
         "handle": "NewsRadar",
         "type": "Media Outlet",
@@ -983,6 +973,16 @@
         "likes": "N/A",
         "retweets": "N/A",
         "time": "Thu, 31 Dec 2026 10:19:00 GMT"
+      },
+      {
+        "author": "ESPN",
+        "handle": "NewsRadar",
+        "type": "Media Outlet",
+        "weight": 0.8,
+        "text": "2027 Aramco Hungarian Grand Prix F1 Live Race Coverage - ESPN",
+        "likes": "N/A",
+        "retweets": "N/A",
+        "time": "Fri, 01 Jan 2027 23:37:33 GMT"
       },
       {
         "author": "Formula 1",
@@ -1017,16 +1017,6 @@
     ],
     "xTracksideFeed": [
       {
-        "author": "ESPN",
-        "handle": "NewsRadar",
-        "type": "Media Outlet",
-        "weight": 0.8,
-        "text": "2027 Aramco Hungarian Grand Prix F1 Live Race Coverage - ESPN",
-        "likes": "N/A",
-        "retweets": "N/A",
-        "time": "Fri, 01 Jan 2027 23:37:33 GMT"
-      },
-      {
         "author": "GPblog",
         "handle": "NewsRadar",
         "type": "Media Outlet",
@@ -1035,6 +1025,16 @@
         "likes": "N/A",
         "retweets": "N/A",
         "time": "Thu, 31 Dec 2026 10:19:00 GMT"
+      },
+      {
+        "author": "ESPN",
+        "handle": "NewsRadar",
+        "type": "Media Outlet",
+        "weight": 0.8,
+        "text": "2027 Aramco Hungarian Grand Prix F1 Live Race Coverage - ESPN",
+        "likes": "N/A",
+        "retweets": "N/A",
+        "time": "Fri, 01 Jan 2027 23:37:33 GMT"
       },
       {
         "author": "Formula 1",
